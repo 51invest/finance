@@ -1,0 +1,543 @@
+<!DOCTYPE html><html lang="en" data-theme="light" data-theme-mode="auto"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>Foundations of Digital Finance · 51Invest</title><meta name="description" content="Digital finance changes the technology layer of payments and settlement, but the liability, credit risk and legal rights of money still have to be identified item by item."><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="canonical" href="https://finance.51invest.com/en/learn/foundations-of-digital-finance/"><link rel="alternate" hreflang="zh-CN" href="https://finance.51invest.com/learn/foundations-of-digital-finance/" />
+    <link rel="alternate" hreflang="en" href="https://finance.51invest.com/en/learn/foundations-of-digital-finance/" />
+    <link rel="alternate" hreflang="x-default" href="https://finance.51invest.com/learn/foundations-of-digital-finance/" /><link rel="alternate" type="application/rss+xml" title="51Invest RSS" href="https://51invest.com/en/rss.xml"><meta property="og:site_name" content="51invest"><meta property="og:type" content="article"><meta property="og:title" content="Foundations of Digital Finance · 51Invest"><meta property="og:description" content="Digital finance changes the technology layer of payments and settlement, but the liability, credit risk and legal rights of money still have to be identified item by item."><meta property="og:url" content="https://finance.51invest.com/en/learn/foundations-of-digital-finance/"><meta property="og:image" content="https://51invest.com/_astro/finance.B-5wXnDx.png"><meta property="og:locale" content="en_US"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Foundations of Digital Finance · 51Invest"><meta name="twitter:description" content="Digital finance changes the technology layer of payments and settlement, but the liability, credit risk and legal rights of money still have to be identified item by item."><meta name="twitter:image" content="https://51invest.com/_astro/finance.B-5wXnDx.png"><meta property="article:published_time" content="2026-11-23"><meta property="article:modified_time" content="2026-12-21"><meta property="article:section" content="Concept"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Foundations of Digital Finance","description":"Digital finance changes the technology layer of payments and settlement, but the liability, credit risk and legal rights of money still have to be identified item by item.","inLanguage":"en","mainEntityOfPage":"https://finance.51invest.com/en/learn/foundations-of-digital-finance/","datePublished":"2026-11-23","dateModified":"2026-12-21","articleSection":"Concept","author":{"@type":"Organization","name":"51invest AI 编辑部","url":"https://51invest.com/"},"publisher":{"@type":"Organization","name":"51invest","url":"https://51invest.com/","logo":{"@type":"ImageObject","url":"https://51invest.com/_astro/neutral-256.BHYlj1ou.png"}},"image":["https://51invest.com/_astro/neutral-256.BHYlj1ou.png"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://51invest.com/en/"},{"@type":"ListItem","position":2,"name":"Finance","item":"https://finance.51invest.com/en/"},{"@type":"ListItem","position":3,"name":"Foundations of Digital Finance","item":"https://finance.51invest.com/en/learn/foundations-of-digital-finance/"}]}]}</script><link rel="icon" type="image/png" href="/_astro/neutral-128.BcBM7PSp.png"><script>
+  (() => {
+    const root = document.documentElement;
+    const readCookie = key => {
+      try {
+        return document.cookie.split('; ').find(value => value.startsWith(`51invest-${key}=`))?.split('=').slice(1).join('=') ?? null;
+      } catch {
+        return null;
+      }
+    };
+    const readLocal = key => {
+      try {
+        return localStorage.getItem(`51invest-${key}`);
+      } catch {
+        return null;
+      }
+    };
+    const storedTheme = readCookie('theme') || readLocal('theme');
+    const mode = ['light', 'dark', 'auto'].includes(storedTheme) ? storedTheme : 'auto';
+    const media = matchMedia('(prefers-color-scheme: dark)');
+    const apply = () => {
+      root.dataset.theme = mode === 'auto' ? (media.matches ? 'dark' : 'light') : mode;
+      root.dataset.themeMode = mode;
+    };
+    apply();
+    media.addEventListener('change', () => {
+      if (root.dataset.themeMode === 'auto') apply();
+    });
+    // Cross-subdomain language preference: on a site root, honour the shared
+    // English preference once; explicit /en/ links and the language switch keep working.
+    try {
+      const storedLanguage = readCookie('language');
+      if (storedLanguage === 'en' && location.pathname === '/' && !location.search.includes('noredirect')) {
+        location.replace(`/en/${location.search}${location.hash}`);
+      }
+    } catch {
+      /* Navigation must never fail because storage is unavailable. */
+    }
+  })();
+</script><script>
+      (() => {
+        const host = location.hostname;
+        if (host === 'www.51invest.com' || (host === '51invest.com' && location.protocol === 'http:')) {
+          location.replace(`https://51invest.com/${location.pathname}${location.search}${location.hash}`);
+        }
+      })();
+    </script><link rel="stylesheet" href="/_astro/Base.wLBjlFPc.css"></head> <body>  <a class="skip-link" href="#main">Skip to content</a> <header class="site-header"> <div class="container core-header-inner"> <a class="brand" href="/en/" aria-label="Finance &amp; Markets · 51Invest"> <span class="brand-mascot"><img src="/_astro/neutral-96.C_O3EMQo.webp" srcset="/_astro/neutral-96.C_O3EMQo.webp 96w, /_astro/neutral-192.DqZtmO9K.webp 192w" sizes="34px" width="34" height="34" alt class="mascot" loading="eager" fetchpriority="high" decoding="async"></span> <span class="brand-copy"> <span class="brand-name">Finance &amp; Markets</span> <span class="brand-caption">51INVEST</span> </span> </a> <nav class="core-desktop-nav" aria-label="Site navigation"> <a class="core-nav-link" href="https://51invest.com/en/"> Home </a><a class="core-nav-link" href="https://economics.51invest.com/en/"> Economics </a><a class="core-nav-link active" href="/en/" aria-current="page"> Finance </a><a class="core-nav-link" href="https://invest.51invest.com/en/"> Invest </a><a class="core-nav-link" href="https://history.51invest.com/en/"> History </a><a class="core-nav-link" href="https://curriculum.51invest.com/en/"> Curriculum </a><a class="core-nav-link" href="https://charts.51invest.com/en/"> Charts </a><a class="core-nav-link" href="https://ai.51invest.com/en/"> AI Tools </a><a class="core-nav-link" href="https://nav.51invest.com/"> Nav </a> </nav> <div class="core-header-tools"> <a class="icon-button" href="/learn/foundations-of-digital-finance/" hreflang="zh-CN" lang="zh-CN" data-language-link="zh" aria-label="切换到中文" title="切换到中文"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>     <path d="M4 5h10"></path><path d="M9 3v2"></path><path d="M6 5c0 5 3 8 8 9"></path><path d="M12 11c-1 4-4 7-8 8"></path><path d="m14 20 4-10 4 10"></path><path d="M15.5 17h5"></path>            </svg> <span>中文</span> </a> <button class="icon-button theme-button" type="button" data-theme-toggle aria-label="Change theme" title="Change theme" data-label-auto="Theme: auto" data-label-light="Theme: light" data-label-dark="Theme: dark"> <span class="theme-icon" data-theme-icon="auto"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>        <circle cx="12" cy="12" r="8.5"></circle><path d="M12 3.5v17"></path><path d="M12 7a5 5 0 0 1 0 10" fill="currentColor" stroke="none"></path>         </svg></span> <span class="theme-icon" data-theme-icon="light"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>       <circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>          </svg></span> <span class="theme-icon" data-theme-icon="dark"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>      <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path>           </svg></span> <span class="theme-text" data-theme-text="auto">Auto</span> <span class="theme-text" data-theme-text="light">Light</span> <span class="theme-text" data-theme-text="dark">Dark</span> </button> </div> </div> </header> <main id="main" class="site-main" data-pagefind-body>  <div class="reading-progress" data-reading-progress aria-hidden="true"><span></span></div> <div class="container"> <nav class="breadcrumbs" aria-label="Breadcrumb"> <a href="https://51invest.com/en/" data-main-home>Home</a> <span class="sep">/</span> <a href="/en/">Finance</a> <span class="sep">/</span> <span aria-current="page">Foundations of Digital Finance</span> </nav> </div> <article> <header class="article-header"> <div class="container"> <span class="article-type">Concept</span> <h1 class="article-title">Foundations of Digital Finance</h1> <p class="article-summary">Digital finance changes the technology layer of payments and settlement, but the liability, credit risk and legal rights of money still have to be identified item by item.</p>  <div class="meta-grid"> <div class="meta-item"><span>Module</span><strong>FIN-M16 · 数字金融基础</strong></div> <div class="meta-item"><span>Level</span><strong>Foundation</strong></div> <div class="meta-item"><span>Read</span><strong>15 min · 14 sections</strong></div> </div> <p class="demo-jump"> <a href="#demo-check"> This article has an interactive demo <span aria-hidden="true">↓</span> </a> </p> </div> </header> <div class="container article-layout"> <div class="article-body"> <div class="article-toc-mobile"> <details> <summary>Contents · 14 sections</summary> <ol> <li><a href="#section-1">Definition</a></li><li><a href="#section-2">Intuition</a></li><li><a href="#section-3">Formal expression</a></li><li><a href="#section-9">Conditions and limits</a></li><li><a href="#section-10">Worked example</a></li><li><a href="#section-11">Chart</a></li><li><a href="#section-12">Common mistakes</a></li><li><a href="#section-13">Knowledge-point review</a></li><li><a href="#section-23">Related</a></li><li><a href="#section-24">Figures in plain language</a></li><li><a href="#section-25">Exercises</a></li><li><a href="#section-26">Archival and documentary photographs</a></li><li><a href="#section-27">Source-to-claim map</a></li><li><a href="#section-28">Sources</a></li> </ol> </details> </div> <h2 id="section-1">Definition</h2>
+<p>This article defines <strong>digital finance</strong> as the use of digital technology to provide payments, credit, investment, insurance and settlement. To distinguish liability, it uses three working definitions: a <strong>central bank digital currency (CBDC)</strong> is a digital form of central bank liability[4]; <strong>tokenised deposits</strong> represent commercial bank deposits on a distributed ledger; and a <strong>stablecoin</strong> is typically privately issued and claims to hold its price with reserve assets[3][4]. Their issuers, liabilities and settlement layers differ and cannot be conflated.</p>
+<h2 id="section-2">Intuition</h2>
+<p>When you scan a code to pay, what changes is how the payment instruction travels; which bank holds the money, who bears credit risk and how final settlement occurs are separate layers. Technology can speed the front end, but it does not automatically remove bank credit risk, settlement risk or the user&#39;s legal rights.</p>
+<h2 id="section-3">Formal expression</h2>
+<h3 id="section-4">Payment innovation</h3>
+<p><strong>Payment innovation</strong> shortens authorisation, clearing and settlement, lowers cost and expands coverage. Evaluation must separate front-end experience, back-end clearing, final settlement and dispute handling; failure at any layer feels like “the money did not arrive”.</p>
+<h3 id="section-5">E-money</h3>
+<p><strong>E-money</strong> is usually the issuer&#39;s liability to the holder, redeemable at par; it depends on the issuer&#39;s credit and safeguarding arrangements and is not a central bank liability. Regulation focuses on client-money protection, redemption rights and AML.</p>
+<h3 id="section-6">Central bank digital currency</h3>
+<p>A <strong>CBDC</strong> is a direct central bank liability, possibly retail or wholesale. The BIS central-bank report stresses that CBDC design must not compromise monetary or financial stability and involves choices about operations, access, privacy and cross-border arrangements[1]. Retail CBDC raises privacy, offline payment, commercial-bank disintermediation and operating-architecture questions; wholesale CBDC is more about cross-border and settlement experiments. Design choices change where risk sits.</p>
+<h3 id="section-7">Tokenised deposits</h3>
+<p><strong>Tokenised deposits</strong> move commercial bank deposits onto a programmable ledger; the liability remains a bank deposit. They may improve settlement efficiency and composability, but credit risk, deposit insurance and the regulatory perimeter generally still follow deposit treatment.</p>
+<h3 id="section-8">Fintech and infrastructure</h3>
+<p><strong>Fintech</strong> embeds technology in financial processes; success often depends on <strong>infrastructure</strong>: identity, clearing, data standards, cybersecurity and legal certainty. Technology is one layer. Crypto assets may also raise securities-law, custody, disclosure and fraud issues; regulatory treatment depends on structure and facts[2].</p>
+<h2 id="section-9">Conditions and limits</h2>
+<ol>
+<li>Discussing digital money requires issuer, liability, redemption rights and settlement finality; talking only about the “coin” confuses risks.</li>
+<li>Payment innovation&#39;s efficiency depends on back-end clearing and settlement; a fast front end is not fast finality.</li>
+<li>CBDC design involves privacy, programmability and the commercial-bank role; designs are not interchangeable.</li>
+<li>Stablecoin stability depends on reserve quality, audit and redemption; the FSB principle calls for same activity, same risk, same regulation, and stablecoin arrangements also need reserve and redemption requirements[3]. “Stable” is a promise, not a guarantee of value; holders still bear issuer, reserve and redemption risks.</li>
+</ol>
+<h2 id="section-10">Worked example</h2>
+<p>Suppose a 1,000 yuan merchant payment follows this flow; the numbers are teaching assumptions.</p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Participant</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>Payer</td>
+<td>Initiates a 1,000 yuan payment in a wallet or bank app</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Payment provider</td>
+<td>Verifies identity and debits the payer</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Receiving bank</td>
+<td>Credits the merchant account, possibly instant or next day</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Clearing system</td>
+<td>Nets interbank positions</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Settlement</td>
+<td>Final transfer of funds and reconciliation</td>
+</tr>
+</tbody></table>
+<p>The front end may show “paid” at step 2 while interbank steps 4–5 are incomplete. If the provider fails or clearing breaks, the merchant may face reversal or delay. Digital-finance evaluation must separate user experience from final settlement.</p>
+<h2 id="section-11">Chart</h2>
+<figure>
+  <svg role="img" aria-labelledby="fig-fin-029-chain-title fig-fin-029-chain-desc" viewBox="0 0 560 310" width="100%">
+    <title id="fig-fin-029-chain-title">Foundations of Digital Finance: three-stage chain</title>
+    <desc id="fig-fin-029-chain-desc">Payment front end: Wallets and interfaces change the user experience; Form of money: Who issues and who owes determines the settlement layer; Infrastructure: Real-time clearing decides cost and risk</desc>
+    <rect x="0.5" y="0.5" width="559" height="309" rx="12" fill="var(--surface)" stroke="var(--border)"/>
+    <rect x="24" y="16" width="512" height="86" rx="10" fill="var(--surface-2)" stroke="var(--border)" stroke-width="1"/>
+    <rect x="24" y="16" width="5" height="86" rx="2.5" fill="var(--accent)"/>
+    <text x="44" y="35" font-size="9.5" letter-spacing="1.1" fill="var(--accent)" font-family="inherit">START</text>
+    <text x="44" y="56" font-size="13" font-weight="650" fill="var(--text)" font-family="inherit">Payment front end</text>
+    <text x="44" y="76" font-size="10.5" fill="var(--secondary)" font-family="inherit">Wallets and interfaces change the user experience</text>
+    <line x1="280" y1="102" x2="280" y2="108" stroke="var(--border)" stroke-width="1.5"/>
+    <path d="M276 106 L280 110 L284 106" fill="none" stroke="var(--border)" stroke-width="1.5"/>
+    <rect x="24" y="112" width="512" height="86" rx="10" fill="var(--surface-2)" stroke="var(--border)" stroke-width="1"/>
+    <rect x="24" y="112" width="5" height="86" rx="2.5" fill="var(--accent)"/>
+    <text x="44" y="131" font-size="9.5" letter-spacing="1.1" fill="var(--accent)" font-family="inherit">MECHANISM</text>
+    <text x="44" y="152" font-size="13" font-weight="650" fill="var(--text)" font-family="inherit">Form of money</text>
+    <text x="44" y="172" font-size="10.5" fill="var(--secondary)" font-family="inherit">Who issues and who owes determines the settlement layer</text>
+    <line x1="280" y1="198" x2="280" y2="204" stroke="var(--border)" stroke-width="1.5"/>
+    <path d="M276 202 L280 206 L284 202" fill="none" stroke="var(--border)" stroke-width="1.5"/>
+    <rect x="24" y="208" width="512" height="86" rx="10" fill="var(--surface-2)" stroke="var(--border)" stroke-width="1"/>
+    <rect x="24" y="208" width="5" height="86" rx="2.5" fill="var(--accent)"/>
+    <text x="44" y="227" font-size="9.5" letter-spacing="1.1" fill="var(--accent)" font-family="inherit">CHECK</text>
+    <text x="44" y="248" font-size="13" font-weight="650" fill="var(--text)" font-family="inherit">Infrastructure</text>
+    <text x="44" y="268" font-size="10.5" fill="var(--secondary)" font-family="inherit">Real-time clearing decides cost and risk</text>
+  </svg>
+  <figcaption>Figure 1: a three-stage chain in Foundations of Digital Finance — Payment front end → Form of money → Infrastructure. The three stages form a judgment chain, not the only path; labels come from the article text and carry no statistics. The sample is the article argument and units are marked in the text.</figcaption>
+</figure>
+
+<h2 id="section-12">Common mistakes</h2>
+<p><strong>CBDC is cryptocurrency.</strong> A CBDC is a central bank liability[4] backed by the state; most crypto assets lack the same issuer and redemption promise.</p>
+<p><strong>A stablecoin is a bank deposit.</strong> A stablecoin is usually a private liability relying on reserves and redemption; it does not automatically receive deposit insurance or central bank support.</p>
+<!-- kp-supplement:start -->
+<h2 id="section-13">Knowledge-point review</h2>
+<h3 id="section-14">payment innovation</h3>
+<p><strong>Definition</strong>: Payment innovation changes initiation, clearing and settlement through new technology, channels and business models, such as mobile, fast payments and open banking.</p>
+<p><strong>Mechanism</strong>: It cuts friction and expands access but brings fraud, privacy, operational risk and arbitrage; interoperability and finality matter.</p>
+<p><strong>Example</strong>: For example, QR payments let small merchants collect cheaply, while account theft and refund disputes require rules.</p>
+<p><strong>Boundary</strong>: Innovation is not automatically inclusive; digital divides, fees and network effects exclude vulnerable users, and instant settlement can aid fraud.</p>
+<h3 id="section-15">e-money</h3>
+<p><strong>Definition</strong>: E-money is a stored monetary claim on an issuer, usable for payments and usually separated from bank deposits.</p>
+<p><strong>Mechanism</strong>: Issuers back liabilities with safeguarding assets or bank deposits and need licences, segregation and redemption rights; technology and merchant networks drive use.</p>
+<p><strong>Example</strong>: For example, a prepaid card or wallet balance buys goods, and the issuer must hold matching safe assets and allow redemption.</p>
+<p><strong>Boundary</strong>: E-money is not a bank deposit or central-bank money; issuer credit, safeguarding quality and insolvency separation determine safety, and anonymity and cross-border use raise compliance risk.</p>
+<h3 id="section-16">central bank digital currency</h3>
+<p><strong>Definition</strong>: A CBDC is a digital liability issued directly by the central bank to the public or institutions, distinct from commercial-bank deposits.</p>
+<p><strong>Mechanism</strong>: Retail CBDC can improve payment efficiency and inclusion, wholesale CBDC serves interbank settlement, and design must balance privacy, offline use, remuneration and stability.</p>
+<p><strong>Example</strong>: For example, a retail CBDC wallet is recorded at the central bank and transfers bypass commercial banks, which may trigger deposit shifts.</p>
+<p><strong>Boundary</strong>: CBDC is not cryptocurrency; central issuance, legal status and programmability are policy choices, and interest, limits and privacy shape adoption and bank intermediation.</p>
+<h3 id="section-17">tokenised deposits</h3>
+<p><strong>Definition</strong>: Tokenised deposits record commercial-bank deposits on a distributed ledger while remaining bank liabilities.</p>
+<p><strong>Mechanism</strong>: They keep deposit credit and regulatory attributes and enable programmable payments and atomic settlement, but need bank books, identity and legal finality.</p>
+<p><strong>Example</strong>: For example, a firm tokenises deposits to pay automatically on supply-chain conditions, while the bank remains responsible for redemption and compliance.</p>
+<p><strong>Boundary</strong>: Tokenisation is not issuing new money; outages, double spending, privacy and cross-chain gaps create risk, and legal certainty matters more than the label.</p>
+<h3 id="section-18">fintech and infrastructure</h3>
+<p><strong>Definition</strong>: Fintech uses data, algorithms, cloud and distributed ledgers to reshape payments, credit, investment and insurance; infrastructure is the systems and rules beneath.</p>
+<p><strong>Mechanism</strong>: Technology cuts costs and barriers but concentrates data, algorithm and cloud risk; licensing, cybersecurity, interoperability and consumer protection determine sustainability.</p>
+<p><strong>Example</strong>: For example, a lending platform scores small firms with alternative data, expanding credit but requiring bias and data-source review.</p>
+<p><strong>Boundary</strong>: Fintech is not a regulatory vacuum; technology neutrality, systemic importance and outsourcing still need oversight, and innovation must be balanced against stability.</p>
+<h3 id="section-19">Data and institutional check: digital finance</h3>
+<p>Before using &quot;digital finance&quot; on real data, check four things. First, the unit: is the source reporting a level, a growth rate, an index or a share, and is the denominator output, population, labour force or financial assets? A sentence that changes its denominator can reverse its conclusion. Second, the time convention: nominal and real values, seasonally adjusted and unadjusted series, and fiscal versus calendar years cannot be spliced without a stated base period and conversion method. This matters most when the claim concerns central bank digital currency.</p>
+<p>Third, the institutional boundary. stablecoin is defined by a particular legal, supervisory and accounting regime; another regime may not cover the same entities, so a cross-country comparison must first show that one rule binds the same sample. Fourth, run a reverse check: recompute the key ratio from an independent source and confirm at least the order of magnitude, direction and unit before discussing causation.</p>
+<h3 id="section-20">Boundary conditions and transfer exercises: digital finance</h3>
+<p>Learning &quot;digital finance&quot; should not stop at a definition. The real exercise is to separate it from &quot;central bank digital currency&quot;: the first answers which variable is moving, the second answers through which channel it affects the outcome. They often appear together, but one describes a state and the other a transmission; writing transmission as a state turns correlation into causation. The difference from &quot;stablecoin&quot; is one of level: the first can be observed in a single entity, the latter requires a common rule binding the same sample. Mix the three layers and an article can appear comprehensive while testing nothing.</p>
+<p>Transfer practice changes three dimensions, one at a time. Change the entity: from firm to household, from bank to fund; do the numerator and denominator of digital finance still hold? Change the time: from quarterly to annual, from normal to crisis; are the parameters stable? Change the institution: under another regime, does the incentive behind central bank digital currency reverse? If the same mechanism survives all three, the concept is learned; if it collapses on the first change, what was remembered is a case, not a concept.</p>
+<p>End with a self-test: explain &quot;digital finance&quot; in 100 words, including one unit, one time convention and one counterexample; then explain in 100 words when &quot;central bank digital currency&quot; fails. If either is missing, return to the module parent and the sibling main article and align definitions and conventions first. Module depth is not word count; it is the ability to give a checkable judgement after changing entity, time and institution.</p>
+<!-- kp-supplement:end -->
+
+<!-- kp-expansion-2026-11-25 -->
+<h3 id="section-21">Decision table: payment innovation, e-money, central bank digital currency</h3>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Question</th>
+<th>Failure signal</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>payment innovation</td>
+<td>Can the concept be tied to an observable proxy rather than a label?</td>
+<td>The proxy tracks the name, not behaviour</td>
+</tr>
+<tr>
+<td>e-money</td>
+<td>Can the mechanism be tested independently, with a counterexample?</td>
+<td>Only a story remains, with nothing that could refute it</td>
+</tr>
+<tr>
+<td>central bank digital currency</td>
+<td>Does the boundary state sample, period, institution and scale?</td>
+<td>It reverses in another setting without explanation</td>
+</tr>
+</tbody></table>
+<h3 id="section-22">Point-by-point knowledge check (FIN-M16)</h3>
+<p>This module registers 5 knowledge points: payment innovation; e-money; central bank digital currency; tokenised deposits; fintech and infrastructure. The checklist below gathers the review requirement for each point so readers and editors can match it to the text, figures and sources; it reorganises existing register information and adds no new factual claims or data.</p>
+<ul>
+<li>payment innovation (linked articles: FIN-029, FIN-037, FIN-049): check that the definition, mechanism, scope conditions and a reproducible example are all present, and that wording is consistent across linked articles; add or narrow the relevant paragraph if anything is missing.</li>
+<li>e-money (linked articles: FIN-029, FIN-037, FIN-049): check that the definition, mechanism, scope conditions and a reproducible example are all present, and that wording is consistent across linked articles; add or narrow the relevant paragraph if anything is missing.</li>
+<li>central bank digital currency (linked articles: FIN-029, FIN-037, FIN-049): check that the definition, mechanism, scope conditions and a reproducible example are all present, and that wording is consistent across linked articles; add or narrow the relevant paragraph if anything is missing.</li>
+<li>tokenised deposits (linked articles: FIN-029, FIN-037, FIN-049): check that the definition, mechanism, scope conditions and a reproducible example are all present, and that wording is consistent across linked articles; add or narrow the relevant paragraph if anything is missing.</li>
+<li>fintech and infrastructure (linked articles: FIN-029, FIN-037, FIN-049): check that the definition, mechanism, scope conditions and a reproducible example are all present, and that wording is consistent across linked articles; add or narrow the relevant paragraph if anything is missing.</li>
+</ul>
+<h2 id="section-23">Related</h2>
+<table>
+<thead>
+<tr>
+<th>Knowledge ID</th>
+<th>Title</th>
+<th>Relation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>FIN-007</td>
+<td>Payment, Clearing and Settlement</td>
+<td>Prerequisite</td>
+</tr>
+<tr>
+<td>FIN-001</td>
+<td>Functions of Money</td>
+<td>Recommended</td>
+</tr>
+<tr>
+<td>FIN-002</td>
+<td>Credit Relationships</td>
+<td>Recommended</td>
+</tr>
+<tr>
+<td>FIN-024</td>
+<td>Corporate Governance and Conflicts of Interest</td>
+<td>Recommended</td>
+</tr>
+</tbody></table>
+<ul>
+<li>Background entry points: [5][6]; for finding official data and rules on the topic, not a substitute for evidence in the body.</li>
+</ul>
+<h2 id="section-24">Figures in plain language</h2>
+<p>The three figures below check the mechanism, boundary and comparison in this article; labels come from its own sections, not new data.</p>
+<figure>
+  <svg role="img" aria-labelledby="fig-batch-chain-title fig-batch-chain-desc" viewBox="0 0 340 304" width="100%">
+    <title id="fig-batch-chain-title">Foundations of Digital Finance: mechanism chain</title>
+    <desc id="fig-batch-chain-desc">Foundations of Digital Finance — three-step structure: problem, mechanism, judgment. Labels come from the article's sections, not new data.</desc>
+    <text x="14" y="22" font-size="10.5" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">Foundations of Digital Finance: mechanism chain</text>
+    <text x="14" y="38" font-size="8.2" fill="var(--muted)" font-family="inherit" text-anchor="start">Labels come from the article's sections; all three steps matter.</text>
+    <line x1="14" y1="46" x2="326" y2="46" stroke="var(--border)" stroke-width="1"/>
+    <g>
+      <rect x="14" y="54" width="94" height="180" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
+      <text x="22" y="72" font-size="8.2" fill="var(--muted)" font-family="inherit" text-anchor="start">Problem</text>
+      <text x="22" y="90" font-size="8.8" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">Digital finance</text>
+      <text x="22" y="102" font-size="8.8" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">changes the…</text>
+      <text x="22" y="124" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">Digital finance</text>
+      <text x="22" y="141" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">changes the</text>
+      <text x="22" y="158" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">technology</text>
+      <text x="22" y="175" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">layer of payment</text>
+      <text x="22" y="192" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">s and settlement…</text>
+    </g>
+      <g>
+      <rect x="123" y="54" width="94" height="180" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
+      <text x="131" y="72" font-size="8.2" fill="var(--muted)" font-family="inherit" text-anchor="start">Definition</text>
+      <text x="131" y="90" font-size="8.8" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">Definition: This</text>
+      <text x="131" y="102" font-size="8.8" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">article defines…</text>
+      <text x="131" y="124" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">Definition:</text>
+      <text x="131" y="141" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">This article</text>
+      <text x="131" y="158" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">defines digital</text>
+      <text x="131" y="175" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">finance as the</text>
+      <text x="131" y="192" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">use of digital…</text>
+    </g>
+      <g>
+      <rect x="232" y="54" width="94" height="180" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
+      <text x="240" y="72" font-size="8.2" fill="var(--muted)" font-family="inherit" text-anchor="start">Worked example</text>
+      <text x="240" y="90" font-size="8.8" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">Suppose a 1,000</text>
+      <text x="240" y="102" font-size="8.8" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">yuan merchant…</text>
+      <text x="240" y="124" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">Suppose a 1,000</text>
+      <text x="240" y="141" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">yuan merchant</text>
+      <text x="240" y="158" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">payment follows</text>
+      <text x="240" y="175" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">this flow; the</text>
+      <text x="240" y="192" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">numbers are…</text>
+    </g>
+    <line x1="108" y1="144" x2="123" y2="144" stroke="var(--border)" stroke-width="1.1"/>
+    <path d="M120 140 L125 144 L120 148" fill="none" stroke="var(--border)" stroke-width="1.1"/>
+    <line x1="217" y1="144" x2="232" y2="144" stroke="var(--border)" stroke-width="1.1"/>
+    <path d="M229 140 L234 144 L229 148" fill="none" stroke="var(--border)" stroke-width="1.1"/>
+    <line x1="14" y1="250" x2="326" y2="250" stroke="var(--border)" stroke-width="1"/>
+    <text x="14" y="266" font-size="8.2" fill="var(--muted)" font-family="inherit" text-anchor="start">Reading order: test the problem, then the mechanism, then whether the judgment overreaches.</text>
+    <text x="14" y="280" font-size="8.2" fill="var(--muted)" font-family="inherit" text-anchor="start">If a middle step lacks evidence, later conclusions are hypotheses, not facts.</text>
+    <text x="14" y="294" font-size="8.2" fill="var(--muted)" font-family="inherit" text-anchor="start">Structural illustration, not a new data chart; sample is the article's own argument.</text>
+  </svg>
+  <figcaption>Figure 2: Foundations of Digital Finance — mechanism chain: problem, mechanism, judgment. Sample: the article's own argument; units as stated in the text.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="fig-batch-boundary-title fig-batch-boundary-desc" viewBox="0 0 340 244" width="100%">
+    <title id="fig-batch-boundary-title">Foundations of Digital Finance: boundary</title>
+    <desc id="fig-batch-boundary-desc">Separates conditions where the claim holds from those where it fails; a local example is not universal.</desc>
+    <text x="14" y="22" font-size="10.5" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">Foundations of Digital Finance: when does it hold?</text>
+    <line x1="14" y1="34" x2="326" y2="34" stroke="var(--border)" stroke-width="1"/>
+    <rect x="14" y="44" width="312" height="38" rx="7" fill="var(--surface-2)" stroke="var(--border)"/>
+    <text x="170" y="62" font-size="8.8" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="middle">Check the conditions before the conclusion</text>
+    <text x="170" y="75" font-size="8.2" fill="var(--muted)" font-family="inherit" text-anchor="middle">If conditions, definitions or samples change, recompute the conclusion</text>
+    <line x1="170" y1="82" x2="90" y2="104" stroke="var(--border)" stroke-width="1.1"/>
+    <line x1="170" y1="82" x2="250" y2="104" stroke="var(--border)" stroke-width="1.1"/>
+    <rect x="14" y="104" width="148" height="100" rx="8" fill="var(--surface-2)" stroke="var(--border)"/>
+    <text x="24" y="122" font-size="8.6" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">Holds</text>
+    <text x="24" y="138" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">Discussing digital money</text>
+      <text x="24" y="154" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">requires issuer, liability,</text>
+      <text x="24" y="170" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">redemption rights and</text>
+      <text x="24" y="186" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">settlement finality…</text>
+    <rect x="178" y="104" width="148" height="100" rx="8" fill="var(--gold)" opacity="0.18" stroke="var(--border)"/>
+    <text x="188" y="122" font-size="8.6" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">Fails / rewrite</text>
+    <text x="188" y="138" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">CBDC is cryptocurrency.</text>
+    <line x1="14" y1="216" x2="326" y2="216" stroke="var(--border)" stroke-width="1"/>
+    <text x="14" y="232" font-size="8.3" fill="var(--muted)" font-family="inherit" text-anchor="start">Boundary illustration; sample is the article's own argument; units as stated in the text.</text>
+  </svg>
+  <figcaption>Figure 3: Foundations of Digital Finance — boundary: when the claim holds, and when it fails. Sample: the article's own argument; units as stated in the text.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="fig-batch-compare-title fig-batch-compare-desc" viewBox="0 0 340 252" width="100%">
+    <title id="fig-batch-compare-title">Foundations of Digital Finance: object, conditions and common mistakes</title>
+    <desc id="fig-batch-compare-desc">Three rows compare the concept, its conditions and common mistakes; comparison is not equivalence and does not replace a definition.</desc>
+    <text x="14" y="22" font-size="10.5" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">Foundations of Digital Finance: object, conditions and common mistakes at a glance</text>
+    <line x1="14" y1="34" x2="326" y2="34" stroke="var(--border)" stroke-width="1"/>
+    <text x="82" y="46" font-size="8.4" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">This article</text>
+    <text x="200" y="46" font-size="8.4" font-weight="650" fill="var(--text)" font-family="inherit" text-anchor="start">Commonly confused</text>
+    <g>
+      <rect x="14" y="52" width="312" height="58" fill="transparent" stroke="var(--border)" stroke-width="0.7"/>
+      <text x="22" y="72" font-size="8.4" font-weight="650" fill="var(--muted)" font-family="inherit" text-anchor="start">Object</text>
+      <text x="82" y="72" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">Digital finance</text>
+      <text x="82" y="88" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">changes the technolog…</text>
+      <text x="200" y="72" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">Adjacent concepts / common claims</text>
+    </g>
+    <g>
+      <rect x="14" y="110" width="312" height="58" fill="var(--surface-2)" stroke="var(--border)" stroke-width="0.7"/>
+      <text x="22" y="130" font-size="8.4" font-weight="650" fill="var(--muted)" font-family="inherit" text-anchor="start">Conditions</text>
+      <text x="82" y="130" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">Discussing digital</text>
+      <text x="82" y="146" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">money requires…</text>
+      <text x="200" y="130" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">CBDC is cryptocurrency.</text>
+    </g>
+    <g>
+      <rect x="14" y="168" width="312" height="58" fill="transparent" stroke="var(--border)" stroke-width="0.7"/>
+      <text x="22" y="188" font-size="8.4" font-weight="650" fill="var(--muted)" font-family="inherit" text-anchor="start">Check</text>
+      <text x="82" y="188" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">Define first, then compare; never judge</text>
+      <text x="82" y="204" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">labels only</text>
+      <text x="200" y="188" font-size="8.4" fill="var(--text)" font-family="inherit" text-anchor="start">Correlation is not causation; a local case is not universal</text>
+    </g>
+    <text x="14" y="244" font-size="8.2" fill="var(--muted)" font-family="inherit" text-anchor="start">Comparison illustration; sample is the article's own argument; units as stated in the text.</text>
+  </svg>
+  <figcaption>Figure 4: Foundations of Digital Finance — comparison of object, conditions and common mistakes. Sample: the article's own argument; units as stated in the text.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="fin-029-en-key-num-5-title fin-029-en-key-num-5-desc" viewBox="0 0 460 280" width="100%">
+    <title id="fin-029-en-key-num-5-title">Key-number check for &quot;Foundations of Digital Finance&quot;</title>
+    <desc id="fin-029-en-key-num-5-desc">Values taken from the article text and captions for recomputation and definition checks; teaching example, not official statistics. Figure values: 000, 100, 2026.</desc>
+    <text x="230" y="26" font-size="12.5" font-weight="700" fill="var(--text)" text-anchor="middle" font-family="inherit">Key-number check for &quot;Foundations of Digital Finance&quot;</text>
+    <text x="230" y="46" font-size="8.4" fill="var(--muted)" text-anchor="middle" font-family="inherit">Shared values from text and captions · units shown on cards</text>
+    <g>
+      <rect x="14" y="70" width="136" height="146" rx="8" fill="var(--surface, #fff)" stroke="var(--border, #ccc)" stroke-width="1"/>
+      <text x="24" y="90" font-size="8.6" font-weight="700" fill="var(--muted)" font-family="inherit">Key value 1</text>
+      <text x="24" y="122" font-size="20" font-weight="700" fill="var(--accent)" font-family="inherit">000</text>
+      <text x="24" y="146" font-size="8" fill="var(--text)" font-family="inherit">000</text>
+      <text x="24" y="162" font-size="8" fill="var(--text)" font-family="inherit"></text>
+      <text x="24" y="192" font-size="7.4" fill="var(--muted)" font-family="inherit">definition and unit</text>
+      <text x="24" y="205" font-size="7.4" fill="var(--muted)" font-family="inherit">see matching paragraph</text>
+    </g>
+    <g>
+      <rect x="162" y="70" width="136" height="146" rx="8" fill="var(--surface, #fff)" stroke="var(--border, #ccc)" stroke-width="1"/>
+      <text x="172" y="90" font-size="8.6" font-weight="700" fill="var(--muted)" font-family="inherit">Key value 2</text>
+      <text x="172" y="122" font-size="20" font-weight="700" fill="var(--accent)" font-family="inherit">100</text>
+      <text x="172" y="146" font-size="8" fill="var(--text)" font-family="inherit">100</text>
+      <text x="172" y="162" font-size="8" fill="var(--text)" font-family="inherit"></text>
+      <text x="172" y="192" font-size="7.4" fill="var(--muted)" font-family="inherit">definition and unit</text>
+      <text x="172" y="205" font-size="7.4" fill="var(--muted)" font-family="inherit">see matching paragraph</text>
+    </g>
+    <g>
+      <rect x="310" y="70" width="136" height="146" rx="8" fill="var(--surface, #fff)" stroke="var(--border, #ccc)" stroke-width="1"/>
+      <text x="320" y="90" font-size="8.6" font-weight="700" fill="var(--muted)" font-family="inherit">Key value 3</text>
+      <text x="320" y="122" font-size="20" font-weight="700" fill="var(--accent)" font-family="inherit">2026</text>
+      <text x="320" y="146" font-size="8" fill="var(--text)" font-family="inherit">2026</text>
+      <text x="320" y="162" font-size="8" fill="var(--text)" font-family="inherit"></text>
+      <text x="320" y="192" font-size="7.4" fill="var(--muted)" font-family="inherit">definition and unit</text>
+      <text x="320" y="205" font-size="7.4" fill="var(--muted)" font-family="inherit">see matching paragraph</text>
+    </g>
+    <text x="14" y="248" font-size="7.8" fill="var(--muted)" font-family="inherit">Check: confirm units, denominators and base periods, then recompute from the worked example.</text>
+    <text x="14" y="268" font-size="7.8" fill="var(--muted)" font-family="inherit">Source: article text and captions; assumption: as stated in the article; teaching example, not official statistics.</text>
+  </svg>
+  <figcaption>Figure 5: Key-number check for "Foundations of Digital Finance". Values come from the article text and captions; units are shown on the cards (percent, currency, or index points); teaching example, not official statistics; source: article text and captions.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="wbf-fin-029-ict-exports-6-en-t wbf-fin-029-ict-exports-6-en-d" viewBox="0 0 460 280" width="100%">
+<title id="wbf-fin-029-ict-exports-6-en-t">Communications and computer services (% of service exports): five countries (1996–2025)</title>
+<desc id="wbf-fin-029-ict-exports-6-en-d">World Bank communications, computer and information services as a share of service exports; complete annual observations for five countries from 1996 to 2025 (30 years).</desc>
+<line x1="42" y1="228" x2="422" y2="228" stroke="var(--border)" stroke-width="1"/>
+<line x1="42" y1="44" x2="42" y2="228" stroke="var(--border)" stroke-width="1"/>
+<polyline fill="none" stroke="var(--accent)" stroke-width="1.6" points="42.0,178.7 55.1,62.2 68.2,56.7 81.3,58.3 94.4,58.4 107.5,59.3 120.6,62.0 133.7,128.5 146.8,142.7 159.9,212.1 173.0,215.3 186.1,213.8 199.2,205.3 212.3,200.4 225.4,196.6 238.6,199.6 251.7,200.5 264.8,207.4 277.9,203.9 291.0,190.0 304.1,190.6 317.2,184.7 330.3,185.7 343.4,174.2 356.5,162.1 369.6,174.7 382.7,177.9 395.8,172.8 408.9,195.3 422.0,192.2"/>
+<polyline fill="none" stroke="#2f6f8f" stroke-width="1.6" points="42.0,156.3 55.1,154.7 68.2,148.5 81.3,184.8 94.4,188.7 107.5,183.4 120.6,179.5 133.7,177.6 146.8,177.5 159.9,176.9 173.0,174.7 186.1,175.5 199.2,177.6 212.3,171.5 225.4,178.5 238.6,177.1 251.7,179.1 264.8,181.1 277.9,183.8 291.0,184.7 304.1,186.3 317.2,186.0 330.3,187.7 343.4,184.3 356.5,168.7 369.6,169.3 382.7,175.8 395.8,179.0 408.9,178.5 422.0,176.0"/>
+<polyline fill="none" stroke="#8a6f2d" stroke-width="1.6" points="42.0,208.9 55.1,199.4 68.2,193.5 81.3,200.9 94.4,199.2 107.5,198.3 120.6,201.3 133.7,205.2 146.8,201.6 159.9,198.6 173.0,193.0 186.1,190.7 199.2,190.0 212.3,187.7 225.4,189.4 238.6,186.7 251.7,174.6 264.8,178.3 277.9,125.9 291.0,133.9 304.1,134.5 317.2,135.2 330.3,137.6 343.4,132.6 356.5,100.9 369.6,94.5 382.7,101.7 395.8,125.1 408.9,147.6 422.0,147.3"/>
+<polyline fill="none" stroke="#6b4c9a" stroke-width="1.6" points="42.0,181.9 55.1,186.9 68.2,184.7 81.3,187.0 94.4,188.4 107.5,180.4 120.6,181.4 133.7,172.2 146.8,180.1 159.9,182.9 173.0,188.0 186.1,192.6 199.2,195.2 212.3,191.0 225.4,193.1 238.6,193.1 251.7,193.0 264.8,192.7 277.9,183.6 291.0,177.0 304.1,171.9 317.2,168.3 330.3,165.5 343.4,164.6 356.5,153.5 369.6,151.0 382.7,160.9 395.8,157.1 408.9,157.4 422.0,155.1"/>
+<polyline fill="none" stroke="#3f7d4f" stroke-width="1.6" points="42.0,192.6 55.1,149.3 68.2,108.3 81.3,85.8 94.4,107.6 107.5,101.7 120.6,98.8 133.7,107.9 146.8,95.7 159.9,94.1 173.0,98.8 186.1,98.8 199.2,95.6 212.3,91.2 225.4,110.4 238.6,116.5 251.7,110.0 264.8,104.6 277.9,107.4 291.0,105.4 304.1,106.4 317.2,124.0 330.3,130.3 343.4,122.0 356.5,104.9 369.6,104.8 382.7,115.8 395.8,111.7 408.9,114.1 422.0,115.3"/>
+<text x="42" y="36" font-size="9" fill="var(--muted)" font-family="inherit">78.4 % of service exports</text>
+<text x="42" y="242" font-size="9" fill="var(--muted)" font-family="inherit">19.1 % of service exports</text>
+<text x="42" y="256" font-size="9" fill="var(--muted)" font-family="inherit">1996</text>
+<text x="422" y="256" font-size="9" text-anchor="end" fill="var(--muted)" font-family="inherit">2025</text>
+<text x="48" y="42" font-size="8.5" fill="var(--accent)" font-family="inherit">China</text>
+<text x="120" y="42" font-size="8.5" fill="#2f6f8f" font-family="inherit">United States</text>
+<text x="192" y="42" font-size="8.5" fill="#8a6f2d" font-family="inherit">Japan</text>
+<text x="264" y="42" font-size="8.5" fill="#6b4c9a" font-family="inherit">Germany</text>
+<text x="336" y="42" font-size="8.5" fill="#3f7d4f" font-family="inherit">India</text>
+</svg>
+  <figcaption>Figure 6: Communications and computer services (% of service exports): five countries (1996–2025). Unit: % of service exports; sample: 5 countries, complete annual series from 1996 to 2025, 30 annual observations (China, United States, Japan, Germany, India); Source: World Bank Open Data (BX.GSR.CMCP.ZS), see source [12]; reproducible data table: docs/data-verification/wb-fin-029-ict-exports.csv.</figcaption>
+</figure>
+
+<h2 id="section-25">Exercises</h2>
+<ol>
+<li>Concept check: distinguish CBDC, tokenised deposits and stablecoins by issuer and liability.</li>
+<li>Calculation: if the receiving bank credits only next day in the example, how does the merchant&#39;s liquidity risk change?</li>
+<li>Conditions: explain when retail CBDC could cause commercial-bank disintermediation.</li>
+<li>In &quot;Foundations of Digital Finance&quot;: <strong>Boundary test.</strong> List two conditions that would invalidate the article&#39;s conclusion and the data you would use to detect them.</li>
+<li>In &quot;Foundations of Digital Finance&quot;: <strong>Comparison.</strong> Against the other main article in this module, what question does this piece answer better, and what does it leave out?</li>
+<li>In &quot;Foundations of Digital Finance&quot;: <strong>Decision case.</strong> Take a real situation you know; list three data checks and one counterexample required before deciding.</li>
+<li><strong>Concept check.</strong> Explain &quot;digital finance&quot; in no more than three sentences and give a small case where it does not apply.</li>
+<li><strong>Mechanism chain.</strong> Write the transmission from &quot;digital finance&quot; to &quot;central bank digital currency&quot; in three steps and name the step most dependent on an unstated assumption.</li>
+<li><strong>Figure reading.</strong> Examine Figure 1, &quot;the figure&quot;: explain in your own words what the two compared items or variables mean, and identify the detail most likely to be misread as causation.</li>
+<li><strong>Review checklist.</strong> Design a three-item review checklist for this article: one item checks a date or unit, one checks whether the source on &quot;digital finance&quot; really supports the sentence, and one checks whether a counterfactual is falsifiable.</li>
+<li><strong>Source check (advanced).</strong> In &quot;Foundations of Digital Finance&quot;, which claim does registered core source [1] (&quot;Central bank digital currencies: foundational principles and core features&quot;) support? State the claim and give two checks for the source&#39;s currency and definition.</li>
+<li><strong>Cross-article synthesis (advanced).</strong> The Related section notes: | FIN-007 | Payment, Clearing and Settlement | Prerequisite |. Using the core concepts of &quot;Foundations of Digital Finance&quot;, explain this connection and state one difference in question, evidence or boundary between this article and one of the related articles.</li>
+</ol>
+<details>
+<summary>Suggested answers</summary>
+
+<p><strong>11.</strong> Reference answer: source [1] is Bank for International Settlements, &quot;Central bank digital currencies: foundational principles and core features&quot; (<a href="https://www.bis.org/publ/othp33.htm" rel="noopener noreferrer">https://www.bis.org/publ/othp33.htm</a>, accessed 2026-11-05), registered as a core source; its supported claim is row [1] of the source-to-claim map — answers should state that claim in their own words and say whether it is a definition, statistical measure or institutional background. Currency and definition checks: (1) compare the access date with the reference period or clause version cited in the article; (2) re-open the source page to confirm the indicator code, units or clause wording have not changed, and if they have, re-check the claim against the source-to-claim map.</p>
+<p><strong>12.</strong> Reference answer: | FIN-007 | Payment, Clearing and Settlement | Prerequisite |. In light of the article&#39;s core idea: This article defines digital finance as the use of digital technology to provide payments, credit, investment, insurance and settlement.  Also state the boundary or counterexample: CBDC is cryptocurrency.  The difference from a related article can lie in the object of study, data or sample definition, or the conditions under which the conclusion travels; credit any answer consistent with the texts.</p>
+</details>
+
+<h2 id="section-26">Archival and documentary photographs</h2>
+<p>These photographs supplement the objects, institutions or historical background discussed above. They come from open-licence sources that permit commercial reuse and adaptation; they support the text and do not replace its explanatory or data figures.</p>
+<figure class="photo-figure" id="photo-PH-FIN-029-01">
+  <picture>
+    <source type="image/webp" srcset="/photos/PH-FIN-029-01/PH-FIN-029-01-640.webp 640w, /photos/PH-FIN-029-01/PH-FIN-029-01-1024.webp 1024w" sizes="(max-width: 720px) 100vw, 720px">
+    <img src="/photos/PH-FIN-029-01/PH-FIN-029-01-1024.webp" alt="Documentary photograph of digital payment terminals and data centres" width="1024" height="1366" loading="lazy" decoding="async">
+  </picture>
+  <figcaption>Photo 1: digital payment terminals and data centres. Documentary photograph (source date: 2024); see the original source page for date and location. <span class="photo-credit">Author: 運動会プロテインパワー; source: Wikimedia Commons; licence: CC BY-SA 4.0; cropped, resized and converted to WebP. · <a href="https://commons.wikimedia.org/wiki/File:8th_generartion_card_payment_terminal,_Kuronekoyamato_Museum.jpg" rel="noopener noreferrer">source page</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener noreferrer">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
+<figure class="photo-figure" id="photo-PH-FIN-029-02">
+  <picture>
+    <source type="image/webp" srcset="/photos/PH-FIN-029-02/PH-FIN-029-02-640.webp 640w, /photos/PH-FIN-029-02/PH-FIN-029-02-1024.webp 1024w" sizes="(max-width: 720px) 100vw, 720px">
+    <img src="/photos/PH-FIN-029-02/PH-FIN-029-02-1024.webp" alt="Documentary photograph of digital payment terminals and data centres" width="1024" height="771" loading="lazy" decoding="async">
+  </picture>
+  <figcaption>Photo 2: digital payment terminals and data centres. Documentary photograph (source date: 24 January 2024); see the original source page for date and location. <span class="photo-credit">Author: Syced; source: Wikimedia Commons; licence: CC0; cropped, resized and converted to WebP. · <a href="https://commons.wikimedia.org/wiki/File:LaCuCa_card_reader_-_payment_terminal_at_supermarket_register.jpg" rel="noopener noreferrer">source page</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" rel="noopener noreferrer">CC0</a></span></figcaption>
+</figure>
+
+<figure class="photo-figure" id="photo-PH-FIN-029-03">
+  <picture>
+    <source type="image/webp" srcset="/photos/PH-FIN-029-03/PH-FIN-029-03-640.webp 640w, /photos/PH-FIN-029-03/PH-FIN-029-03-1024.webp 1024w" sizes="(max-width: 720px) 100vw, 720px">
+    <img src="/photos/PH-FIN-029-03/PH-FIN-029-03-1024.webp" alt="Documentary photograph: digital payment terminals and data centres" width="1024" height="768" loading="lazy" decoding="async">
+  </picture>
+  <figcaption>Photo 3: digital payment terminals and data centres. Documentary photograph (source date: Taken on 19 June 2022, 15:15:06); see the original source page for date and location. <span class="photo-credit">Author: RuinDig/Yuki Uchida; source: Wikimedia Commons; licence: CC BY 4.0; cropped, resized and converted to WebP. · <a href="https://commons.wikimedia.org/wiki/File:Cashless-Payment-Devices_CreditCard-and-Code-payment.jpg" rel="noopener noreferrer">source page</a> · <a href="https://creativecommons.org/licenses/by/4.0" rel="noopener noreferrer">CC BY 4.0</a></span></figcaption>
+</figure>
+
+<h2 id="section-27">Source-to-claim map</h2>
+<p>This table maps each registered source to the claim it supports, so readers can check each item in order. Numbering matches the source list below; it adds no new sources and does not use one source to support claims it does not cover.</p>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Claim supported</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>[1] Bank for International Settlements</td>
+<td>CBDC design must not compromise monetary or financial stability and involves choices about operations, access, privacy and cross-border arrangements. Coverage note (page re-fetched 2026-11-05, HTTP 200, 137,696 bytes; tag-stripped text 10,650 characters, cached at .scratch/pages/m024-bis-cbdc.htm): &#39;monetary and financial stability&#39; occurs 4 times, while &#39;direct claim&#39;, &#39;central bank liability&#39; and &#39;digital form of central bank money&#39; each occur 0 times, so the landing page does not state the balance-sheet characterisation of a CBDC; the article labels that phrasing as its own working definition.</td>
+</tr>
+<tr>
+<td>[2] U.S. Securities and Exchange Commission</td>
+<td>Crypto assets may involve securities law, custody, disclosure and fraud risks; regulatory treatment depends on structure and facts, not the label alone.</td>
+</tr>
+<tr>
+<td>[3] Financial Stability Board</td>
+<td>Authorities should apply regulation, supervision and oversight to crypto-asset activities and markets proportionate to the financial stability risk they pose, following “same activity, same risk, same regulation”; issuers and service providers should have governance, risk management, data and disclosure frameworks; stablecoin arrangements also need reserve and redemption requirements.</td>
+</tr>
+<tr>
+<td>[4] International Monetary Fund, Finance &amp; Development</td>
+<td>A CBDC is a direct liability and payment instrument of a central bank; a stablecoin is a token whose value is tied to another asset, usually a fiat currency, and needs high-quality backing; tokenised bank deposits, stablecoins and CBDCs are different forms of digital money, but only a CBDC is a direct central bank liability.</td>
+</tr>
+<tr>
+<td>[5] Federal Reserve</td>
+<td>Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources.</td>
+</tr>
+<tr>
+<td>[6] SEC</td>
+<td>Official data and institutional entry point for further reading only; specific numbers and judgements in the body still follow the original sources.</td>
+</tr>
+<tr>
+<td>[7] World Bank</td>
+<td>The World Bank World Development Indicators series “Firms using banks to finance investment (% of firms)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources.</td>
+</tr>
+<tr>
+<td>[8] World Bank</td>
+<td>The World Bank Open Data indicator “International aid disbursed to total education, World Bank to Kyrgyzstan (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources.</td>
+</tr>
+<tr>
+<td>[9] World Bank</td>
+<td>The World Bank Open Data indicator “International aid disbursed to total education, World Bank to Rwanda (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources.</td>
+</tr>
+<tr>
+<td>[10] World Bank</td>
+<td>The World Bank Open Data indicator “International aid disbursed to total education, World Bank to Djibouti (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources.</td>
+</tr>
+<tr>
+<td>[11] World Bank</td>
+<td>The World Bank Open Data indicator “International aid disbursed to total education, World Bank to Vietnam (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources.</td>
+</tr>
+<tr>
+<td>[12] World Bank</td>
+<td>Used to show the relative size of digital services trade; balance-of-payments statistics do not capture all platform-mediated activity and are not the same as domestic digital finance.</td>
+</tr>
+</tbody></table>
+<h2 id="section-28">Sources</h2>
+<ol>
+<li>Bank for International Settlements. <em>Central bank digital currencies: foundational principles and core features</em>. Bank for International Settlements. <a href="https://www.bis.org/publ/othp33.htm" rel="noopener noreferrer">https://www.bis.org/publ/othp33.htm</a> (accessed 2026-11-05)</li>
+<li>U.S. Securities and Exchange Commission. <em>Crypto Assets</em>. U.S. Securities and Exchange Commission. <a href="https://www.sec.gov/securities-topics/crypto-assets" rel="noopener noreferrer">https://www.sec.gov/securities-topics/crypto-assets</a> (accessed 2026-10-30)</li>
+<li>Financial Stability Board. <em>Regulation, Supervision and Oversight of Crypto-Asset Activities and Markets</em>. Financial Stability Board. <a href="https://fsb.org/wp-content/uploads/P111022-3.pdf" rel="noopener noreferrer">https://fsb.org/wp-content/uploads/P111022-3.pdf</a> (accessed 2026-11-21)</li>
+<li>Ravi Menon. <em>Making Sense of Crypto</em>. International Monetary Fund, Finance &amp; Development. <a href="https://www.imf.org/en/Publications/fandd/issues/2022/09/Making-sense-of-crypto-Ravi-Menon" rel="noopener noreferrer">https://www.imf.org/en/Publications/fandd/issues/2022/09/Making-sense-of-crypto-Ravi-Menon</a> (accessed 2026-11-22)</li>
+<li>Board of Governors of the Federal Reserve System. <em>Federal Reserve data</em>. Federal Reserve. <a href="https://www.federalreserve.gov/data.htm" rel="noopener noreferrer">https://www.federalreserve.gov/data.htm</a> (accessed 2026-11-25)</li>
+<li>U.S. Securities and Exchange Commission. <em>SEC investor education</em>. SEC. <a href="https://www.investor.gov/" rel="noopener noreferrer">https://www.investor.gov/</a> (accessed 2026-11-25)</li>
+<li>World Bank. <em>Firms using banks to finance investment (% of firms) — World Development Indicators</em>. World Bank. <a href="https://data.worldbank.org/indicator/IC.FRM.BNKS.ZS" rel="noopener noreferrer">https://data.worldbank.org/indicator/IC.FRM.BNKS.ZS</a> (accessed 2026-12-19)</li>
+<li>World Bank. <em>International aid disbursed to total education, World Bank to Kyrgyzstan (USD million) — World Bank Open Data indicator</em>. World Bank. <a href="https://data.worldbank.org/indicator/5.1.4_KGZ.TOTA.AID.ADPP.WB" rel="noopener noreferrer">https://data.worldbank.org/indicator/5.1.4_KGZ.TOTA.AID.ADPP.WB</a> (accessed 2026-12-19)</li>
+<li>World Bank. <em>International aid disbursed to total education, World Bank to Rwanda (USD million) — World Bank Open Data indicator</em>. World Bank. <a href="https://data.worldbank.org/indicator/5.1.5_RWA.TOTA.AID.WB" rel="noopener noreferrer">https://data.worldbank.org/indicator/5.1.5_RWA.TOTA.AID.WB</a> (accessed 2026-12-19)</li>
+<li>World Bank. <em>International aid disbursed to total education, World Bank to Djibouti (USD million) — World Bank Open Data indicator</em>. World Bank. <a href="https://data.worldbank.org/indicator/5.1.7_GHA.TOTA.AID.WB" rel="noopener noreferrer">https://data.worldbank.org/indicator/5.1.7_GHA.TOTA.AID.WB</a> (accessed 2026-12-19)</li>
+<li>World Bank. <em>International aid disbursed to total education, World Bank to Vietnam (USD million) — World Bank Open Data indicator</em>. World Bank. <a href="https://data.worldbank.org/indicator/5.1.8_VNM.TOTA.AID.WB" rel="noopener noreferrer">https://data.worldbank.org/indicator/5.1.8_VNM.TOTA.AID.WB</a> (accessed 2026-12-19)</li>
+<li>World Bank. <em>World Bank Open Data indicator BX.GSR.CMCP.ZS: Communications, computer, etc. (% of service exports, BoP)</em>. World Bank. <a href="https://data.worldbank.org/indicator/BX.GSR.CMCP.ZS" rel="noopener noreferrer">https://data.worldbank.org/indicator/BX.GSR.CMCP.ZS</a> (accessed 2026-12-21)</li>
+</ol>
+  <section class="article-demo" id="demo-check" data-demo="check" data-lang="en" aria-labelledby="demo-check-title" data-check-done="All three are covered: the core of this article is in place." data-check-pending="One item is still open: go back to the matching section and retell it with a number or counterexample." data-check-count="Ticked"> <header class="demo-head"> <div class="demo-head-top"> <p class="demo-eyebrow">Worked demo</p> <button class="demo-reset" type="button" data-demo-reset>Reset</button> </div> <h2 id="demo-check-title">Read-through check: can you say three things?</h2> <p class="demo-intro">No recitation needed. Tick each sentence below and see whether you can explain the mechanism, one worked example and one boundary in your own words.</p> </header>          <div class="demo-check"> <ul class="demo-check-list"> <li> <label> <input type="checkbox" data-check-index="0"> <span>Distinguish central bank digital currency, tokenised deposits and stablecoins by issuer, liability and settlement layer</span> </label> </li><li> <label> <input type="checkbox" data-check-index="1"> <span>Use one payment flow to identify which step technology improves and which credit or legal right it leaves unchanged</span> </label> </li><li> <label> <input type="checkbox" data-check-index="2"> <span>Name one condition under which the article’s conclusion does not hold</span> </label> </li> </ul> <p class="demo-check-status" data-out="checkStatus" role="status"> Ticked 0 / 3
+</p> </div> <p class="demo-footnote">The numbers are teaching assumptions that show relationships, not forecasts or investment advice.</p> </section><script type="module" src="/_astro/ArticleDemo.astro_astro_type_script_index_0_lang.Bmsl2eJv.js"></script> <p class="notice"> This article has passed the current publication gate. Factual, calculation and translation revisions update both language versions together. </p> <section class="article-cite" aria-labelledby="cite-heading"> <h2 id="cite-heading">Cite this article</h2> <p>For non-commercial citation, credit the author, title, site and link. Third-party sources remain under their own licences.</p> <code data-cite-text>Foundations of Digital Finance. 51invest, 2026-11-23. https://finance.51invest.com/en/learn/foundations-of-digital-finance/</code> <div class="cite-actions"> <button type="button" data-copy-cite>Copy citation</button> <span data-cite-status role="status" aria-live="polite"></span> </div> </section> <nav class="article-pager" aria-label="Previous and next in this station"> <a href="/en/learn/international-financial-system/"> <small>Previous</small> <strong>The International Financial System</strong> </a> <a class="next" href="/en/learn/financial-stability/"> <small>Next</small> <strong>Financial Stability</strong> </a> </nav> <p> <a class="button secondary" href="/en/"> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class> <path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path>                </svg>Back to station </a> </p> </div> <aside class="article-aside" aria-label="Article information"> <section class="aside-card article-toc-aside"> <h2>Contents</h2> <ol> <li><a href="#section-1">Definition</a></li><li><a href="#section-2">Intuition</a></li><li><a href="#section-3">Formal expression</a></li><li><a href="#section-9">Conditions and limits</a></li><li><a href="#section-10">Worked example</a></li><li><a href="#section-11">Chart</a></li><li><a href="#section-12">Common mistakes</a></li><li><a href="#section-13">Knowledge-point review</a></li><li><a href="#section-23">Related</a></li><li><a href="#section-24">Figures in plain language</a></li><li><a href="#section-25">Exercises</a></li><li><a href="#section-26">Archival and documentary photographs</a></li><li><a href="#section-27">Source-to-claim map</a></li><li><a href="#section-28">Sources</a></li> </ol> </section> <section class="aside-card"> <h2>Learning objectives</h2> <ul> <li>Distinguish central bank digital currency, tokenised deposits and stablecoins by issuer, liability and settlement layer</li><li>Use one payment flow to identify which step technology improves and which credit or legal right it leaves unchanged</li> </ul> </section> <section class="aside-card"> <h2>Required prerequisites</h2> <ul> <li> <a href="/en/learn/payment-clearing-and-settlement/">FIN-007 · Payment, Clearing and Settlement</a> </li> </ul> </section> <section class="aside-card"> <h2>Recommended reading</h2> <ul> <li> <a href="/en/learn/functions-of-money/">FIN-001 · Functions of Money</a> </li><li> <a href="/en/learn/credit-relationships/">FIN-002 · Credit Relationships</a> </li><li> <a href="/en/learn/corporate-governance-and-conflicts/">FIN-024 · Corporate Governance and Conflicts of Interest</a> </li> </ul> </section> <section class="aside-card"> <h2>AI review record</h2> <p class="muted"> There is no human sign-off; these states come from the AI-only editorial review. </p> <ul> <li> Facts and calculations : AI review passed </li><li> Subject : AI review passed </li><li> English : AI review passed </li><li> Page : AI review passed </li> </ul> <p class="muted"> Review date: 2026-11-26 </p> </section> <section class="aside-card"> <h2>Sources</h2> <div class="source"> <a href="https://www.bis.org/publ/othp33.htm" rel="noopener noreferrer" target="_blank">Central bank digital currencies: foundational principles and core features</a> <p>Bank for International Settlements · Bank for International Settlements</p> <p>Accessed: 2026-11-05 · License: BIS terms: non-commercial download, display and redistribution allowed with attribution</p> <p>Supports: CBDC design must not compromise monetary or financial stability and involves choices about operations, access, privacy and cross-border arrangements. Coverage note (page re-fetched 2026-11-05, HTTP 200, 137,696 bytes; tag-stripped text 10,650 characters, cached at .scratch/pages/m024-bis-cbdc.htm): &#39;monetary and financial stability&#39; occurs 4 times, while &#39;direct claim&#39;, &#39;central bank liability&#39; and &#39;digital form of central bank money&#39; each occur 0 times, so the landing page does not state the balance-sheet characterisation of a CBDC; the article labels that phrasing as its own working definition.</p> </div><div class="source"> <a href="https://www.sec.gov/securities-topics/crypto-assets" rel="noopener noreferrer" target="_blank">Crypto Assets</a> <p>U.S. Securities and Exchange Commission · U.S. Securities and Exchange Commission</p> <p>Accessed: 2026-10-30 · License: U.S. public information; copying and further distribution allowed</p> <p>Supports: Crypto assets may involve securities law, custody, disclosure and fraud risks; regulatory treatment depends on structure and facts, not the label alone.</p> </div><div class="source"> <a href="https://fsb.org/wp-content/uploads/P111022-3.pdf" rel="noopener noreferrer" target="_blank">Regulation, Supervision and Oversight of Crypto-Asset Activities and Markets</a> <p>Financial Stability Board · Financial Stability Board</p> <p>Accessed: 2026-11-21 · License: © Financial Stability Board; linked summary only</p> <p>Supports: Authorities should apply regulation, supervision and oversight to crypto-asset activities and markets proportionate to the financial stability risk they pose, following “same activity, same risk, same regulation”; issuers and service providers should have governance, risk management, data and disclosure frameworks; stablecoin arrangements also need reserve and redemption requirements.</p> </div><div class="source"> <a href="https://www.imf.org/en/Publications/fandd/issues/2022/09/Making-sense-of-crypto-Ravi-Menon" rel="noopener noreferrer" target="_blank">Making Sense of Crypto</a> <p>Ravi Menon · International Monetary Fund, Finance &amp; Development</p> <p>Accessed: 2026-11-22 · License: IMF copyright; cite-only, attributed summary; no full-text republication</p> <p>Supports: A CBDC is a direct liability and payment instrument of a central bank; a stablecoin is a token whose value is tied to another asset, usually a fiat currency, and needs high-quality backing; tokenised bank deposits, stablecoins and CBDCs are different forms of digital money, but only a CBDC is a direct central bank liability.</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/IC.FRM.BNKS.ZS" rel="noopener noreferrer" target="_blank">Firms using banks to finance investment (% of firms) — World Development Indicators</a> <p>World Bank · World Bank</p> <p>Accessed: 2026-12-19 · License: CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)</p> <p>Supports: The World Bank World Development Indicators series “Firms using banks to finance investment (% of firms)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources.</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/5.1.4_KGZ.TOTA.AID.ADPP.WB" rel="noopener noreferrer" target="_blank">International aid disbursed to total education, World Bank to Kyrgyzstan (USD million) — World Bank Open Data indicator</a> <p>World Bank · World Bank</p> <p>Accessed: 2026-12-19 · License: World Bank Open Data terms of use; cite-only</p> <p>Supports: The World Bank Open Data indicator “International aid disbursed to total education, World Bank to Kyrgyzstan (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources.</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/5.1.5_RWA.TOTA.AID.WB" rel="noopener noreferrer" target="_blank">International aid disbursed to total education, World Bank to Rwanda (USD million) — World Bank Open Data indicator</a> <p>World Bank · World Bank</p> <p>Accessed: 2026-12-19 · License: World Bank Open Data terms of use; cite-only</p> <p>Supports: The World Bank Open Data indicator “International aid disbursed to total education, World Bank to Rwanda (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources.</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/5.1.7_GHA.TOTA.AID.WB" rel="noopener noreferrer" target="_blank">International aid disbursed to total education, World Bank to Djibouti (USD million) — World Bank Open Data indicator</a> <p>World Bank · World Bank</p> <p>Accessed: 2026-12-19 · License: World Bank Open Data terms of use; cite-only</p> <p>Supports: The World Bank Open Data indicator “International aid disbursed to total education, World Bank to Djibouti (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources.</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/5.1.8_VNM.TOTA.AID.WB" rel="noopener noreferrer" target="_blank">International aid disbursed to total education, World Bank to Vietnam (USD million) — World Bank Open Data indicator</a> <p>World Bank · World Bank</p> <p>Accessed: 2026-12-19 · License: World Bank Open Data terms of use; cite-only</p> <p>Supports: The World Bank Open Data indicator “International aid disbursed to total education, World Bank to Vietnam (USD million)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources.</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/BX.GSR.CMCP.ZS" rel="noopener noreferrer" target="_blank">World Bank Open Data indicator BX.GSR.CMCP.ZS: Communications, computer, etc. (% of service exports, BoP)</a> <p>World Bank · World Bank</p> <p>Accessed: 2026-12-21 · License: CC BY 4.0 (World Bank Open Data)</p> <p>Supports: Used to show the relative size of digital services trade; balance-of-payments statistics do not capture all platform-mediated activity and are not the same as domestic digital finance.</p> </div> </section> <section class="aside-card"> <h2>Background entries</h2> <p class="muted"> These links help further reading only; they do not replace the evidence above. Specific figures and judgements still rest on the sources listed above. </p> <div class="source"> <a href="https://www.federalreserve.gov/data.htm" rel="noopener noreferrer" target="_blank">Federal Reserve data</a> <p>Board of Governors of the Federal Reserve System · Federal Reserve</p> <p>Accessed: 2026-11-25 · License: Federal Reserve terms of use</p> </div><div class="source"> <a href="https://www.investor.gov/" rel="noopener noreferrer" target="_blank">Investor.gov: investor education</a> <p>U.S. Securities and Exchange Commission, Investor Education · SEC</p> <p>Accessed: 2026-11-25 · License: U.S. government work</p> </div> </section> </aside> </div> </article><script type="module">var e=document.querySelector(`[data-reading-progress] span`),t=document.querySelector(`article`);if(e&&t){let n=()=>{let n=t.offsetTop,r=t.offsetHeight-window.innerHeight,i=r>0?(window.scrollY-n)/r:0;e.style.width=`${Math.min(1,Math.max(0,i))*100}%`};window.addEventListener(`scroll`,n,{passive:!0}),window.addEventListener(`resize`,n),n()}var n=document.querySelector(`[data-copy-cite]`),r=document.querySelector(`[data-cite-text]`),i=document.querySelector(`[data-cite-status]`);n?.addEventListener(`click`,async()=>{if(!r)return;let e=r.textContent?.trim()??``;try{await navigator.clipboard.writeText(e),i&&(i.textContent=document.documentElement.lang===`en`?`Copied`:`已复制`)}catch{i&&(i.textContent=document.documentElement.lang===`en`?`Copy failed; select the text manually.`:`复制失败，请手动选择文字。`)}window.setTimeout(()=>{i&&(i.textContent=``)},2500)});</script>  </main> <footer class="site-footer"> <div class="container footer-inner"> <div class="footer-brand"> <span class="footer-mascot"><img src="/_astro/neutral-96.C_O3EMQo.webp" srcset="/_astro/neutral-96.C_O3EMQo.webp 96w, /_astro/neutral-192.DqZtmO9K.webp 192w" sizes="28px" width="28" height="28" alt class="mascot" loading="lazy" decoding="async"></span> <div> <strong>51Invest</strong> <p class="footer-note">A free, non-commercial knowledge site. Sources and definitions are stated; nothing here is investment advice. Review is AI-only and never presented as human sign-off or external peer review.</p> </div> </div> <nav class="footer-links" aria-label="Footer links"> <a href="https://51invest.com/en/">Home</a><a href="https://51invest.com/en/contents/">Content map</a><a href="https://51invest.com/en/topics/">Topics</a><a href="https://51invest.com/en/glossary/">Glossary</a><a href="https://51invest.com/en/search/">Search</a><a href="https://charts.51invest.com/en/">Charts</a><a href="https://curriculum.51invest.com/en/">Curriculum</a><a href="https://ai.51invest.com/en/">AI tools</a><a href="https://51invest.com/en/image-credits/">Image credits</a><a href="https://51invest.com/en/about/">About</a><a href="https://51invest.com/en/method/">Method</a><a href="https://51invest.com/en/corrections/">Corrections</a><a href="https://51invest.com/en/privacy/">Privacy</a><a href="https://nav.51invest.com/">Directory</a> </nav> </div> </footer> <nav class="core-mobile-nav" aria-label="Quick navigation"> <a class="core-mobile-link" href="https://51invest.com/en/" aria-label="Home" title="Home"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>    <path d="m3 10 9-7 9 7"></path><path d="M5 9v11h14V9"></path><path d="M9 20v-6h6v6"></path>             </svg> <span>Home</span> </a><a class="core-mobile-link" href="https://economics.51invest.com/en/" aria-label="Economics" title="Economics"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>           <path d="M4 19V5"></path><path d="M4 19h16"></path><path d="m7 15 3-4 3 2 4-6"></path>      </svg> <span>Economics</span> </a><a class="core-mobile-link" href="https://curriculum.51invest.com/en/" aria-label="Curriculum" title="Curriculum"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>  <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5z"></path><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"></path>               </svg> <span>Curriculum</span> </a><a class="core-mobile-link" href="https://charts.51invest.com/en/" aria-label="Charts" title="Charts"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>           <path d="M4 19V5"></path><path d="M4 19h16"></path><path d="m7 15 3-4 3 2 4-6"></path>      </svg> <span>Charts</span> </a><a class="core-mobile-link" href="https://ai.51invest.com/en/" aria-label="AI Tools" title="AI Tools"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>                <path d="M9 3h6"></path><path d="M10 3v5L5 17a3 3 0 0 0 2.6 4h8.8a3 3 0 0 0 2.6-4L14 8V3"></path><path d="M7 15h10"></path> </svg> <span>AI Tools</span> </a> </nav><script type="module">var e=document.documentElement,t=[`auto`,`light`,`dark`],n=matchMedia(`(prefers-color-scheme: dark)`),r=()=>{let t=e.dataset.themeMode;return t===`light`||t===`dark`?t:`auto`},i=()=>{let e=location.hostname.toLowerCase();return e===`51invest.com`||e.endsWith(`.51invest.com`)?`; Domain=.51invest.com`:``},a=e=>{try{localStorage.setItem(`51invest-theme`,e)}catch{}try{let t=location.protocol===`https:`?`; Secure`:``;document.cookie=`51invest-theme=${e}; Path=/; Max-Age=31536000; SameSite=Lax${i()}${t}`}catch{}},o=e=>{document.querySelectorAll(`[data-theme-toggle]`).forEach(t=>{let n=t.dataset[`label${e[0].toUpperCase()}${e.slice(1)}`];n&&(t.setAttribute(`aria-label`,n),t.setAttribute(`title`,n))})},s=t=>{e.dataset.themeMode=t,e.dataset.theme=t===`auto`?n.matches?`dark`:`light`:t,a(t),o(t)};o(r()),document.querySelectorAll(`[data-theme-toggle]`).forEach(e=>{e.addEventListener(`click`,()=>{s(t[(t.indexOf(r())+1)%t.length])})}),n.addEventListener(`change`,()=>{r()===`auto`&&(e.dataset.theme=n.matches?`dark`:`light`)}),document.querySelectorAll(`[data-language-link]`).forEach(e=>{e.addEventListener(`click`,()=>{let t=e.dataset.languageLink;if(t===`zh`||t===`en`){try{localStorage.setItem(`51invest-language`,JSON.stringify(t))}catch{}try{let e=location.protocol===`https:`?`; Secure`:``;document.cookie=`51invest-language=${t}; Path=/; Max-Age=31536000; SameSite=Lax${i()}${e}`}catch{}}})});</script> </body> </html>

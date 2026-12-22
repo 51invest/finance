@@ -1,0 +1,542 @@
+<!DOCTYPE html><html lang="en" data-theme="light" data-theme-mode="auto"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><title>Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices · 51Invest</title><meta name="description" content="This article puts &quot;marginal pricing&quot;, &quot;capacity market&quot; and &quot;negative electricity price&quot; on the same judgment chain, unifying the caliber first, and then discussing the mechanism and boundaries."><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="referrer" content="strict-origin-when-cross-origin"><link rel="canonical" href="https://finance.51invest.com/markets/en/learn/power-merit-order-capacity-negative-prices/"><link rel="alternate" hreflang="zh-CN" href="https://finance.51invest.com/markets/learn/power-merit-order-capacity-negative-prices/" />
+    <link rel="alternate" hreflang="en" href="https://finance.51invest.com/markets/en/learn/power-merit-order-capacity-negative-prices/" />
+    <link rel="alternate" hreflang="x-default" href="https://finance.51invest.com/markets/learn/power-merit-order-capacity-negative-prices/" /><link rel="alternate" type="application/rss+xml" title="51Invest RSS" href="https://51invest.com/en/rss.xml"><meta property="og:site_name" content="51invest"><meta property="og:type" content="article"><meta property="og:title" content="Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices · 51Invest"><meta property="og:description" content="This article puts &quot;marginal pricing&quot;, &quot;capacity market&quot; and &quot;negative electricity price&quot; on the same judgment chain, unifying the caliber first, and then discussing the mechanism and boundaries."><meta property="og:url" content="https://finance.51invest.com/markets/en/learn/power-merit-order-capacity-negative-prices/"><meta property="og:image" content="https://51invest.com/_astro/markets.DKcvA6Jy.png"><meta property="og:locale" content="en_US"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices · 51Invest"><meta name="twitter:description" content="This article puts &quot;marginal pricing&quot;, &quot;capacity market&quot; and &quot;negative electricity price&quot; on the same judgment chain, unifying the caliber first, and then discussing the mechanism and boundaries."><meta name="twitter:image" content="https://51invest.com/_astro/markets.DKcvA6Jy.png"><meta property="article:published_time" content="2026-11-25"><meta property="article:modified_time" content="2026-12-21"><meta property="article:section" content="Concept"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices","description":"This article puts \"marginal pricing\", \"capacity market\" and \"negative electricity price\" on the same judgment chain, unifying the caliber first, and then discussing the mechanism and boundaries.","inLanguage":"en","mainEntityOfPage":"https://finance.51invest.com/markets/en/learn/power-merit-order-capacity-negative-prices/","datePublished":"2026-11-25","dateModified":"2026-12-21","articleSection":"Concept","author":{"@type":"Organization","name":"51invest AI 编辑部","url":"https://51invest.com/"},"publisher":{"@type":"Organization","name":"51invest","url":"https://51invest.com/","logo":{"@type":"ImageObject","url":"https://51invest.com/_astro/neutral-256.BHYlj1ou.png"}},"image":["https://51invest.com/_astro/neutral-256.BHYlj1ou.png"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://51invest.com/en/"},{"@type":"ListItem","position":2,"name":"Markets","item":"https://finance.51invest.com/markets/en/"},{"@type":"ListItem","position":3,"name":"Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices","item":"https://finance.51invest.com/markets/en/learn/power-merit-order-capacity-negative-prices/"}]}]}</script><link rel="icon" type="image/png" href="/_astro/neutral-128.BcBM7PSp.png"><script>
+  (() => {
+    const root = document.documentElement;
+    const readCookie = key => {
+      try {
+        return document.cookie.split('; ').find(value => value.startsWith(`51invest-${key}=`))?.split('=').slice(1).join('=') ?? null;
+      } catch {
+        return null;
+      }
+    };
+    const readLocal = key => {
+      try {
+        return localStorage.getItem(`51invest-${key}`);
+      } catch {
+        return null;
+      }
+    };
+    const storedTheme = readCookie('theme') || readLocal('theme');
+    const mode = ['light', 'dark', 'auto'].includes(storedTheme) ? storedTheme : 'auto';
+    const media = matchMedia('(prefers-color-scheme: dark)');
+    const apply = () => {
+      root.dataset.theme = mode === 'auto' ? (media.matches ? 'dark' : 'light') : mode;
+      root.dataset.themeMode = mode;
+    };
+    apply();
+    media.addEventListener('change', () => {
+      if (root.dataset.themeMode === 'auto') apply();
+    });
+    // Cross-subdomain language preference: on a site root, honour the shared
+    // English preference once; explicit /en/ links and the language switch keep working.
+    try {
+      const storedLanguage = readCookie('language');
+      if (storedLanguage === 'en' && location.pathname === '/' && !location.search.includes('noredirect')) {
+        location.replace(`/en/${location.search}${location.hash}`);
+      }
+    } catch {
+      /* Navigation must never fail because storage is unavailable. */
+    }
+  })();
+</script><script>
+      (() => {
+        const host = location.hostname;
+        if (host === 'www.51invest.com' || (host === '51invest.com' && location.protocol === 'http:')) {
+          location.replace(`https://51invest.com/${location.pathname}${location.search}${location.hash}`);
+        }
+      })();
+    </script><link rel="stylesheet" href="/_astro/Base.wLBjlFPc.css"></head> <body>  <a class="skip-link" href="#main">Skip to content</a> <header class="site-header"> <div class="container core-header-inner"> <a class="brand" href="/en/" aria-label="Finance &amp; Markets · 51Invest"> <span class="brand-mascot"><img src="/_astro/neutral-96.C_O3EMQo.webp" srcset="/_astro/neutral-96.C_O3EMQo.webp 96w, /_astro/neutral-192.DqZtmO9K.webp 192w" sizes="34px" width="34" height="34" alt class="mascot" loading="eager" fetchpriority="high" decoding="async"></span> <span class="brand-copy"> <span class="brand-name">Finance &amp; Markets</span> <span class="brand-caption">51INVEST</span> </span> </a> <nav class="core-desktop-nav" aria-label="Site navigation"> <a class="core-nav-link" href="https://51invest.com/en/"> Home </a><a class="core-nav-link" href="https://economics.51invest.com/en/"> Economics </a><a class="core-nav-link active" href="/en/" aria-current="page"> Finance </a><a class="core-nav-link" href="https://invest.51invest.com/en/"> Invest </a><a class="core-nav-link" href="https://history.51invest.com/en/"> History </a><a class="core-nav-link" href="https://curriculum.51invest.com/en/"> Curriculum </a><a class="core-nav-link" href="https://charts.51invest.com/en/"> Charts </a><a class="core-nav-link" href="https://ai.51invest.com/en/"> AI Tools </a><a class="core-nav-link" href="https://nav.51invest.com/"> Nav </a> </nav> <div class="core-header-tools"> <a class="icon-button" href="/markets/learn/power-merit-order-capacity-negative-prices/" hreflang="zh-CN" lang="zh-CN" data-language-link="zh" aria-label="切换到中文" title="切换到中文"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>     <path d="M4 5h10"></path><path d="M9 3v2"></path><path d="M6 5c0 5 3 8 8 9"></path><path d="M12 11c-1 4-4 7-8 8"></path><path d="m14 20 4-10 4 10"></path><path d="M15.5 17h5"></path>            </svg> <span>中文</span> </a> <button class="icon-button theme-button" type="button" data-theme-toggle aria-label="Change theme" title="Change theme" data-label-auto="Theme: auto" data-label-light="Theme: light" data-label-dark="Theme: dark"> <span class="theme-icon" data-theme-icon="auto"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>        <circle cx="12" cy="12" r="8.5"></circle><path d="M12 3.5v17"></path><path d="M12 7a5 5 0 0 1 0 10" fill="currentColor" stroke="none"></path>         </svg></span> <span class="theme-icon" data-theme-icon="light"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>       <circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>          </svg></span> <span class="theme-icon" data-theme-icon="dark"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>      <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path>           </svg></span> <span class="theme-text" data-theme-text="auto">Auto</span> <span class="theme-text" data-theme-text="light">Light</span> <span class="theme-text" data-theme-text="dark">Dark</span> </button> </div> </div> </header> <main id="main" class="site-main" data-pagefind-body>  <div class="reading-progress" data-reading-progress aria-hidden="true"><span></span></div> <div class="container"> <nav class="breadcrumbs" aria-label="Breadcrumb"> <a href="https://51invest.com/en/" data-main-home>Home</a> <span class="sep">/</span> <a href="/markets/en/">Markets</a> <span class="sep">/</span> <span aria-current="page">Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices</span> </nav> </div> <article> <header class="article-header"> <div class="container"> <span class="article-type">Concept</span> <h1 class="article-title">Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices</h1> <p class="article-summary">This article puts &quot;marginal pricing&quot;, &quot;capacity market&quot; and &quot;negative electricity price&quot; on the same judgment chain, unifying the caliber first, and then discussing the mechanism and boundaries.</p>  <div class="meta-grid"> <div class="meta-item"><span>Module</span><strong>MKT-M08 · 能源与电力</strong></div> <div class="meta-item"><span>Level</span><strong>Advanced</strong></div> <div class="meta-item"><span>Read</span><strong>15 min · 22 sections</strong></div> </div> <p class="demo-jump"> <a href="#demo-check"> This article has an interactive demo <span aria-hidden="true">↓</span> </a> </p> </div> </header> <div class="container article-layout"> <div class="article-body"> <div class="article-toc-mobile"> <details> <summary>Contents · 22 sections</summary> <ol> <li><a href="#section-1">Problem and conclusion</a></li><li><a href="#section-2">Definitions and boundaries</a></li><li><a href="#section-3">Mechanism chain</a></li><li><a href="#section-4">Data and conventions</a></li><li><a href="#section-5">Evidence grades</a></li><li><a href="#section-6">Timeline and institutional dates</a></li><li><a href="#section-7">Orders of magnitude and sensitivity</a></li><li><a href="#section-8">Counterfactual and boundaries</a></li><li><a href="#section-9">Three misreadings</a></li><li><a href="#section-10">Application checklist</a></li><li><a href="#section-11">Review and the next judgement</a></li><li><a href="#section-12">One-page worksheet</a></li><li><a href="#section-13">Interfaces with other articles</a></li><li><a href="#section-14">Related</a></li><li><a href="#section-15">Figures</a></li><li><a href="#section-16">Exercises</a></li><li><a href="#section-17">Archival and documentary photographs</a></li><li><a href="#section-18">Advanced review note</a></li><li><a href="#section-19">Extended check</a></li><li><a href="#section-20">Learning objectives and review path</a></li><li><a href="#section-21">Source-to-claim map</a></li><li><a href="#section-22">Sources</a></li> </ol> </details> </div> <h2 id="section-1">Problem and conclusion</h2>
+<p>&quot;Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices&quot; looks like a technical detail, but it decides a larger question: are we comparing the same object, or placing numbers from different conventions side by side? This article uses &quot;marginal pricing&quot; as the entry point, moves through &quot;capacity market&quot; and &quot;Negative electricity price&quot;, and ends with a checkable conclusion. The conclusion is not &quot;bigger is better&quot; or &quot;safer is better&quot;; it is that the metric can support comparison only when unit, time and institutional boundary agree.</p>
+<p>State the conclusion in three lines: direction, condition and counterexample. If the three lines cannot be written, the concept is not defined yet, and more data will only amplify the confusion.</p>
+<h2 id="section-2">Definitions and boundaries</h2>
+<p>&quot;marginal pricing&quot; has at least three common definitions: a stock, a flow and a ratio. A stock is a balance at a point in time; a flow is a change over a period; a ratio divides one by the other. Change the denominator and the conclusion changes. Treating a stock growth rate as a flow growth rate is one of the most common errors.[1]</p>
+<p>&quot;capacity market&quot; brings the definition into institutions. Who is included and who is excluded depends on law, supervision and accounting rules. Before a cross-country comparison, confirm that the same rule binds the sample; otherwise the observed gap may be an institutional difference, not a behavioural one.[2]</p>
+<p>&quot;Negative electricity price&quot; determines the boundary. A metric can be valid in a normal range and fail in an extreme range. Dropping extreme observations overstates stability; treating them as normal understates risk.[3]</p>
+<h2 id="section-3">Mechanism chain</h2>
+<p>The first chain is &quot;marginal pricing to capacity market&quot;. A change in the first alters the observable value of the second, but valuation, timing and statistical revision sit in between; one cannot jump straight to a conclusion.</p>
+<p>The second chain is &quot;capacity market to Negative electricity price&quot;. Institutions turn a metric into an incentive: the same number implies different behaviour under different rules.</p>
+<p>The third chain is feedback. Behaviour changes, and the metric itself is redefined or recollected, producing a metric-behaviour-metric loop. Ignoring the loop turns an endogenous change into an exogenous shock.</p>
+<p>The fourth chain is the boundary. If any link leaves its valid range, the whole chain must be downgraded to a scenario analysis.</p>
+<h2 id="section-4">Data and conventions</h2>
+<p>First align the unit: is the level nominal or real, what is the denominator of the ratio, and which year is the base of the index? Then align time: annual, quarterly and monthly series cannot be spliced without a stated conversion, and seasonal adjustment must be described.[4]</p>
+<p>Next run a revision check. Advance, revised and final values can point in different directions; backtesting a decision with final data introduces future information. Finally, recompute independently: switch to another source and confirm that the order of magnitude and direction still agree.</p>
+<p>The four checks need no complex model. They need a table with denominator, base period, timing and source for every number. If the table cannot be filled, the number does not belong in the conclusion.</p>
+<h2 id="section-5">Evidence grades</h2>
+<p>Evidence about &quot;marginal pricing&quot; comes in at least four layers. The first is law, regulation and statistical definition: what is counted, what is excluded. The second is a consistent dataset: how large and in which direction. The third is academic or official evaluation: whether the mechanism is identified. The fourth is a case narrative: how it happened under specific conditions.</p>
+<p>The layers cannot substitute for one another. Clear rules do not prove a quantity; a quantity does not prove causation; a vivid case does not prove generalisability. Attach every sentence to one layer so the reader knows how much to trust it.</p>
+<p>When two layers conflict, check the convention first, then the timing, and only then the explanation. Most conflicts are not &quot;right versus wrong&quot;; they are two numbers answering different questions.</p>
+<h2 id="section-6">Timeline and institutional dates</h2>
+<p>&quot;capacity market&quot; does not change evenly. A rule taking effect, a statistical revision or a change in market structure creates a break. Splicing data across a break into a smooth curve disguises institutional change as a trend.</p>
+<p>Handle the timeline with three dates: the rule&#39;s effective date, the date the data first became available, and the date of the revision. When the three differ, reconstruct the decision with what was visible then, not with what is known now.</p>
+<p>This matters most for &quot;Negative electricity price&quot;. After an extreme event, supervision and disclosure usually change; using post-event parameters to simulate the pre-event world systematically overstates or understates the shock. The timeline is not decoration; it is part of identification.</p>
+<h2 id="section-7">Orders of magnitude and sensitivity</h2>
+<p>Calculate the order of magnitude before the precise value. Move &quot;marginal pricing&quot; by 10%, 25% and 50%, and see whether the conclusion survives. If a 10% change flips it, the claim depends on a narrow parameter range.</p>
+<p>Next test the denominator. The same numerator divided by output, population, assets or transaction volume can produce a different ranking. Then test the sample: drop the top and bottom 5% and see whether the mean, elasticity and correlation remain stable.</p>
+<p>Sensitivity analysis is not a collection of scenarios. Its purpose is to identify the assumption the conclusion fears most. Once found, write that assumption as an explicit condition rather than hiding it in a footnote.</p>
+<h2 id="section-8">Counterfactual and boundaries</h2>
+<p>A counterfactual is not &quot;what if the event had not happened&quot;. It is &quot;what would change if one operable variable moved while everything else stayed fixed&quot;. For &quot;capacity market&quot;, the operable variable may be a rule, a price, an inventory or a disclosure frequency; do not change three at once.</p>
+<p>A valid counterfactual states what changed, what stayed fixed, which metric measures the result and how long the observation lasts. Miss one and the counterfactual becomes a story.</p>
+<p>The boundary is simpler: separate the normal, stress and extreme ranges of &quot;Negative electricity price&quot;. Normal-range conclusions can guide routine judgement; stress-range conclusions are risk warnings; extreme-range conclusions are scenarios, not baseline forecasts.</p>
+<h2 id="section-9">Three misreadings</h2>
+<p>First, treating &quot;marginal pricing&quot; as a single metric. It may be a composite whose components move in opposite directions; the total then hides the mechanism.</p>
+<p>Second, treating the institutional difference in &quot;capacity market&quot; as a behavioural difference. Different rules create different incentives; without aligning institutions, the comparison is between two worlds.</p>
+<p>Third, extrapolating beyond the boundary of &quot;Negative electricity price&quot;. Correlations, elasticities and fees that hold in a normal range change in a crisis or at an extreme price. Before extrapolating, ask whether the sample covers the case.</p>
+<h2 id="section-10">Application checklist</h2>
+<ul>
+<li>What are the entity, period and unit of this number?</li>
+<li>Is the denominator output, population, assets or transaction volume?</li>
+<li>Are nominal and real, adjusted and unadjusted series aligned?</li>
+<li>Which entities does the rule cover, and which are excluded?</li>
+<li>Which assumption, if changed, reverses the conclusion?</li>
+<li>Can an independent source reproduce the order of magnitude?</li>
+</ul>
+<p>The checklist turns a concept into an executable judgement; it does not replace thought. Every item needs an evidence location, or it is only a slogan.</p>
+<h2 id="section-11">Review and the next judgement</h2>
+<p>Review is not a restatement of the outcome; it is an audit of the evidence chain. First check whether the convention of &quot;marginal pricing&quot; was revised after the fact, then whether the institution behind &quot;capacity market&quot; changed, and finally whether the boundary of &quot;Negative electricity price&quot; was crossed.</p>
+<p>Write the judgement as a falsifiable sentence: &quot;If A happens, B should appear within C; otherwise the claim fails.&quot; Only then can the next similar case distinguish a wrong model from changed conditions.</p>
+<p>Keep three records: the sources used, the information unavailable at the time, and the reason the judgement changed afterwards. Separating the three reduces hindsight bias and lets articles in the same module check one another.</p>
+<h2 id="section-12">One-page worksheet</h2>
+<ul>
+<li>Subject: marginal pricing, capacity market, Negative electricity price.</li>
+<li>Convention: unit, denominator, base period, seasonal adjustment.</li>
+<li>Institution: covered entities, excluded entities, effective date.</li>
+<li>Quantity: baseline, three sensitivities, the assumption most feared.</li>
+<li>Evidence: one rule, one dataset, one study, one case.</li>
+<li>Conclusion: direction, condition and refutation signal in one sentence each.</li>
+<li>Review: independent source, recomputation, reserved objection.</li>
+</ul>
+<p>A full worksheet does not prove the conclusion. It exposes hidden assumptions so the next reader can refute them item by item.</p>
+<h2 id="section-13">Interfaces with other articles</h2>
+<ul>
+<li>Return to the module parent and confirm that this article answers one adjacent question.</li>
+<li>Read with the measurement article and align unit and base period first.</li>
+<li>Read with the identification article and separate description, correlation and causation.</li>
+<li>Read with the case article and test this article&#39;s boundary on a concrete event.</li>
+</ul>
+<p>Write the interfaces into your notes; they are more useful than memorising a conclusion. Knowledge points in one module should be able to check one another.</p>
+<h2 id="section-14">Related</h2>
+<ul>
+<li>Suggested reading: MKT-013, MKT-014.</li>
+</ul>
+<h2 id="section-15">Figures</h2>
+<figure>
+  <svg role="img" aria-labelledby="mkt-053-en-1-title mkt-053-en-1-desc" viewBox="0 0 460 300" width="100%">
+    <title id="mkt-053-en-1-title">Concept map</title>
+    <desc id="mkt-053-en-1-desc">marginal pricing, capacity market, Negative electricity price and the conclusion.</desc>
+    <rect x="24" y="62" width="194" height="82" rx="8" fill="var(--surface)" stroke="var(--border)"></rect>
+    <text x="34" y="80" font-size="10" font-weight="700" fill="var(--accent)">Step 1</text>
+    <foreignObject x="32" y="88" width="178" height="48"><div xmlns="http://www.w3.org/1999/xhtml" style="font: 11px/1.3 inherit; color: var(--text);">marginal pricing</div></foreignObject>
+    <rect x="242" y="62" width="194" height="82" rx="8" fill="var(--surface)" stroke="var(--border)"></rect>
+    <text x="252" y="80" font-size="10" font-weight="700" fill="var(--accent)">Step 2</text>
+    <foreignObject x="250" y="88" width="178" height="48"><div xmlns="http://www.w3.org/1999/xhtml" style="font: 11px/1.3 inherit; color: var(--text);">capacity market</div></foreignObject>
+    <rect x="24" y="168" width="194" height="82" rx="8" fill="var(--surface)" stroke="var(--border)"></rect>
+    <text x="34" y="186" font-size="10" font-weight="700" fill="var(--accent)">Step 3</text>
+    <foreignObject x="32" y="194" width="178" height="48"><div xmlns="http://www.w3.org/1999/xhtml" style="font: 11px/1.3 inherit; color: var(--text);">Negative electricity price</div></foreignObject>
+    <rect x="242" y="168" width="194" height="82" rx="8" fill="var(--surface)" stroke="var(--border)"></rect>
+    <text x="252" y="186" font-size="10" font-weight="700" fill="var(--accent)">Step 4</text>
+    <foreignObject x="250" y="194" width="178" height="48"><div xmlns="http://www.w3.org/1999/xhtml" style="font: 11px/1.3 inherit; color: var(--text);">Judgment conclusion</div></foreignObject>
+  </svg>
+  <figcaption>Figure 1：Concept map。 Four steps in teaching order, not the only path.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="mkt-053-en-2-title mkt-053-en-2-desc" viewBox="0 0 460 300" width="100%">
+    <title id="mkt-053-en-2-title">Mechanism chain</title>
+    <desc id="mkt-053-en-2-desc">marginal pricing, capacity market, Negative electricity price transmit in order.</desc>
+    <rect x="18" y="92" width="98" height="70" rx="7" fill="var(--surface)" stroke="var(--border)"></rect>
+    <foreignObject x="25" y="100" width="84" height="52"><div xmlns="http://www.w3.org/1999/xhtml" style="font: 10.5px/1.3 inherit; color: var(--text);">marginal pricing</div></foreignObject>
+    <rect x="128" y="92" width="98" height="70" rx="7" fill="var(--surface)" stroke="var(--border)"></rect>
+    <foreignObject x="135" y="100" width="84" height="52"><div xmlns="http://www.w3.org/1999/xhtml" style="font: 10.5px/1.3 inherit; color: var(--text);">capacity market</div></foreignObject>
+    <rect x="238" y="92" width="98" height="70" rx="7" fill="var(--surface)" stroke="var(--border)"></rect>
+    <foreignObject x="245" y="100" width="84" height="52"><div xmlns="http://www.w3.org/1999/xhtml" style="font: 10.5px/1.3 inherit; color: var(--text);">Negative electricity price</div></foreignObject>
+    <rect x="348" y="92" width="98" height="70" rx="7" fill="var(--surface)" stroke="var(--border)"></rect>
+    <foreignObject x="355" y="100" width="84" height="52"><div xmlns="http://www.w3.org/1999/xhtml" style="font: 10.5px/1.3 inherit; color: var(--text);">boundary</div></foreignObject>
+  </svg>
+  <figcaption>Figure 2：Mechanism chain。 Arrows show a teaching sequence.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="mkt-053-en-3-title mkt-053-en-3-desc" viewBox="0 0 460 300" width="100%">
+    <title id="mkt-053-en-3-title">Data check table</title>
+    <desc id="mkt-053-en-3-desc">Four checks: unit, base, timing and source.</desc>
+    <rect x="24" y="66" width="412" height="34" rx="6" fill="var(--surface)" stroke="var(--border)"></rect>
+    <text x="36" y="87" font-size="10.5" font-weight="700" fill="var(--accent)">Unit</text>
+    <text x="150" y="87" font-size="10.5" fill="var(--text)">level/flow/ratio</text>
+    <rect x="24" y="111" width="412" height="34" rx="6" fill="var(--surface)" stroke="var(--border)"></rect>
+    <text x="36" y="132" font-size="10.5" font-weight="700" fill="var(--accent)">Base</text>
+    <text x="150" y="132" font-size="10.5" fill="var(--text)">nominal/real</text>
+    <rect x="24" y="156" width="412" height="34" rx="6" fill="var(--surface)" stroke="var(--border)"></rect>
+    <text x="36" y="177" font-size="10.5" font-weight="700" fill="var(--accent)">Timing</text>
+    <text x="150" y="177" font-size="10.5" fill="var(--text)">adjusted/unadjusted</text>
+    <rect x="24" y="201" width="412" height="34" rx="6" fill="var(--surface)" stroke="var(--border)"></rect>
+    <text x="36" y="222" font-size="10.5" font-weight="700" fill="var(--accent)">Source</text>
+    <text x="150" y="222" font-size="10.5" fill="var(--text)">advance/final</text>
+  </svg>
+  <figcaption>Figure 3：Data check table。 Miss one check and the conclusion is downgraded.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="mkt-053-en-4-title mkt-053-en-4-desc" viewBox="0 0 460 300" width="100%">
+    <title id="mkt-053-en-4-title">Usability matrix</title>
+    <desc id="mkt-053-en-4-desc">Two sets of conditions: measurement and institutions.</desc>
+    <rect x="24" y="64" width="194" height="84" rx="8" fill="var(--surface)" stroke="var(--border)"></rect>
+    <foreignObject x="34" y="76" width="174" height="62"><div xmlns="http://www.w3.org/1999/xhtml" style="font: 11px/1.3 inherit; color: var(--text);">Consistent</div></foreignObject>
+    <rect x="242" y="64" width="194" height="84" rx="8" fill="var(--surface)" stroke="var(--border)"></rect>
+    <foreignObject x="252" y="76" width="174" height="62"><div xmlns="http://www.w3.org/1999/xhtml" style="font: 11px/1.3 inherit; color: var(--text);">Conflict</div></foreignObject>
+    <rect x="24" y="170" width="194" height="84" rx="8" fill="var(--surface)" stroke="var(--border)"></rect>
+    <foreignObject x="34" y="182" width="174" height="62"><div xmlns="http://www.w3.org/1999/xhtml" style="font: 11px/1.3 inherit; color: var(--text);">Comparable</div></foreignObject>
+    <rect x="242" y="170" width="194" height="84" rx="8" fill="var(--surface)" stroke="var(--border)"></rect>
+    <foreignObject x="252" y="182" width="174" height="62"><div xmlns="http://www.w3.org/1999/xhtml" style="font: 11px/1.3 inherit; color: var(--text);">Different</div></foreignObject>
+  </svg>
+  <figcaption>Figure 4：Usability matrix。 A decision tool, not a probability estimate.; sample: teaching assumption (MKT-053); units: as labelled in the figure.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="mkt-053-en-key-num-5-title mkt-053-en-key-num-5-desc" viewBox="0 0 460 280" width="100%">
+    <title id="mkt-053-en-key-num-5-title">Key-number check for &quot;Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices&quot;</title>
+    <desc id="mkt-053-en-key-num-5-desc">Values taken from the article text and captions for recomputation and definition checks; teaching example, not official statistics. Figure values: 10%, 25%, 50%.</desc>
+    <text x="230" y="26" font-size="12.5" font-weight="700" fill="var(--text)" text-anchor="middle" font-family="inherit">Key-number check for &quot;Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices&quot;</text>
+    <text x="230" y="46" font-size="8.4" fill="var(--muted)" text-anchor="middle" font-family="inherit">Shared values from text and captions · units shown on cards</text>
+    <g>
+      <rect x="14" y="70" width="136" height="146" rx="8" fill="var(--surface, #fff)" stroke="var(--border, #ccc)" stroke-width="1"/>
+      <text x="24" y="90" font-size="8.6" font-weight="700" fill="var(--muted)" font-family="inherit">Key value 1</text>
+      <text x="24" y="122" font-size="20" font-weight="700" fill="var(--accent)" font-family="inherit">10%</text>
+      <text x="24" y="146" font-size="8" fill="var(--text)" font-family="inherit">and 50%, and </text>
+      <text x="24" y="162" font-size="8" fill="var(--text)" font-family="inherit">see whether t</text>
+      <text x="24" y="192" font-size="7.4" fill="var(--muted)" font-family="inherit">definition and unit</text>
+      <text x="24" y="205" font-size="7.4" fill="var(--muted)" font-family="inherit">see matching paragraph</text>
+    </g>
+    <g>
+      <rect x="162" y="70" width="136" height="146" rx="8" fill="var(--surface, #fff)" stroke="var(--border, #ccc)" stroke-width="1"/>
+      <text x="172" y="90" font-size="8.6" font-weight="700" fill="var(--muted)" font-family="inherit">Key value 2</text>
+      <text x="172" y="122" font-size="20" font-weight="700" fill="var(--accent)" font-family="inherit">25%</text>
+      <text x="172" y="146" font-size="8" fill="var(--text)" font-family="inherit">50%, and see </text>
+      <text x="172" y="162" font-size="8" fill="var(--text)" font-family="inherit">whether the c</text>
+      <text x="172" y="192" font-size="7.4" fill="var(--muted)" font-family="inherit">definition and unit</text>
+      <text x="172" y="205" font-size="7.4" fill="var(--muted)" font-family="inherit">see matching paragraph</text>
+    </g>
+    <g>
+      <rect x="310" y="70" width="136" height="146" rx="8" fill="var(--surface, #fff)" stroke="var(--border, #ccc)" stroke-width="1"/>
+      <text x="320" y="90" font-size="8.6" font-weight="700" fill="var(--muted)" font-family="inherit">Key value 3</text>
+      <text x="320" y="122" font-size="20" font-weight="700" fill="var(--accent)" font-family="inherit">50%</text>
+      <text x="320" y="146" font-size="8" fill="var(--text)" font-family="inherit">see whether t</text>
+      <text x="320" y="162" font-size="8" fill="var(--text)" font-family="inherit">he conclusion</text>
+      <text x="320" y="192" font-size="7.4" fill="var(--muted)" font-family="inherit">definition and unit</text>
+      <text x="320" y="205" font-size="7.4" fill="var(--muted)" font-family="inherit">see matching paragraph</text>
+    </g>
+    <text x="14" y="248" font-size="7.8" fill="var(--muted)" font-family="inherit">Check: confirm units, denominators and base periods, then recompute from the worked example.</text>
+    <text x="14" y="268" font-size="7.8" fill="var(--muted)" font-family="inherit">Source: article text and captions; assumption: as stated in the article; teaching example, not official statistics.</text>
+  </svg>
+  <figcaption>Figure 5: Key-number check for "Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices". Values come from the article text and captions; units are shown on the cards (percent, currency, or index points); teaching example, not official statistics; source: article text and captions.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="psb2-mkt-053-coal-australian-6-en-t psb2-mkt-053-coal-australian-6-en-d" viewBox="0 0 460 280" width="100%">
+<title id="psb2-mkt-053-coal-australian-6-en-t">World Bank commodity prices: Australian thermal coal (2000–2026)</title>
+<desc id="psb2-mkt-053-coal-australian-6-en-d">World Bank commodity prices: Australian thermal coal (2000–2026), World Bank Pink Sheet monthly nominal USD price series.</desc>
+<line x1="48" y1="228" x2="422" y2="228" stroke="var(--border)" stroke-width="1"/>
+<line x1="48" y1="44" x2="48" y2="228" stroke="var(--border)" stroke-width="1"/>
+<polyline fill="none" stroke="var(--accent)" stroke-width="1.6" points="48.0,214.2 49.2,214.2 50.3,214.2 51.5,214.2 52.7,214.0 53.8,214.0 55.0,214.0 56.2,214.0 57.4,213.4 58.5,213.4 59.7,213.4 60.9,212.0 62.0,211.5 63.2,211.5 64.4,211.3 65.5,211.0 66.7,210.8 67.9,210.8 69.0,210.8 70.2,210.8 71.4,211.2 72.5,211.4 73.7,212.6 74.9,213.3 76.0,213.3 77.2,213.1 78.4,213.2 79.6,213.4 80.7,213.5 81.9,214.3 83.1,215.0 84.2,215.3 85.4,215.2 86.6,214.5 87.7,214.5 88.9,214.5 90.1,214.3 91.2,214.2 92.4,214.5 93.6,214.8 94.8,214.9 95.9,214.6 97.1,214.5 98.3,214.1 99.4,213.6 100.6,213.3 101.8,212.4 102.9,210.8 104.1,209.3 105.3,207.7 106.4,205.0 107.6,203.3 108.8,202.1 109.9,200.8 111.1,200.1 112.3,200.9 113.5,202.5 114.6,202.0 115.8,203.5 117.0,203.7 118.1,203.4 119.3,204.6 120.5,204.2 121.6,204.0 122.8,204.0 124.0,204.2 125.1,204.2 126.3,204.9 127.5,206.4 128.6,207.5 129.8,209.2 131.0,209.1 132.2,207.2 133.3,205.4 134.5,204.6 135.7,203.4 136.8,203.5 138.0,203.6 139.2,203.5 140.3,204.2 141.5,205.7 142.7,206.8 143.8,206.1 145.0,204.6 146.2,204.0 147.3,203.4 148.5,202.5 149.7,202.2 150.9,202.2 152.0,200.1 153.2,197.8 154.4,197.0 155.5,197.4 156.7,194.9 157.9,191.1 159.0,188.6 160.2,188.3 161.4,172.7 162.5,178.0 163.7,176.2 164.9,172.2 166.0,161.9 167.2,154.1 168.4,162.5 169.6,165.7 170.7,182.0 171.9,188.1 173.1,193.4 174.2,193.1 175.4,194.7 176.6,200.3 177.7,199.3 178.9,198.9 180.1,196.2 181.2,195.3 182.4,195.8 183.6,197.7 184.7,196.4 185.9,193.4 187.1,191.7 188.3,186.3 189.4,187.4 190.6,187.3 191.8,185.1 192.9,185.1 194.1,185.8 195.3,186.7 196.4,189.1 197.6,187.1 198.8,186.1 199.9,182.3 201.1,178.0 202.3,172.5 203.4,174.1 204.6,175.0 205.8,176.4 206.9,177.7 208.1,177.3 209.3,177.1 210.5,177.3 211.6,176.2 212.8,177.6 214.0,179.8 215.1,180.6 216.3,178.7 217.5,178.5 218.6,182.2 219.8,183.7 221.0,186.8 222.1,190.1 223.3,189.7 224.5,188.6 225.7,189.4 226.8,192.2 228.0,190.6 229.2,187.9 230.3,187.9 231.5,187.1 232.7,188.6 233.8,189.9 235.0,189.9 236.2,191.8 237.3,194.0 238.5,194.1 239.7,193.8 240.8,193.1 242.0,192.0 243.2,191.2 244.3,192.3 245.5,194.3 246.7,195.5 247.9,195.7 249.0,195.4 250.2,196.2 251.4,197.3 252.5,197.2 253.7,198.4 254.9,199.2 256.0,199.7 257.2,199.7 258.4,200.1 259.5,197.1 260.7,198.8 261.9,202.1 263.0,200.2 264.2,201.1 265.4,200.7 266.6,201.0 267.7,201.6 268.9,202.9 270.1,203.6 271.2,203.7 272.4,204.9 273.6,204.4 274.7,203.7 275.9,204.3 277.1,204.0 278.2,203.4 279.4,200.2 280.6,197.8 281.8,195.7 282.9,187.4 284.1,183.8 285.3,189.7 286.4,191.5 287.6,192.9 288.8,192.6 289.9,191.5 291.1,195.1 292.3,192.5 293.4,190.0 294.6,185.7 295.8,186.0 296.9,186.3 298.1,186.5 299.3,184.8 300.5,182.6 301.6,182.8 302.8,186.4 304.0,187.6 305.1,183.1 306.3,179.6 307.5,177.5 308.6,178.4 309.8,179.6 311.0,181.8 312.1,184.9 313.3,184.6 314.5,185.7 315.6,186.9 316.8,187.8 318.0,190.3 319.1,192.0 320.3,195.8 321.5,196.0 322.7,198.5 323.8,198.3 325.0,197.1 326.2,198.0 327.3,198.3 328.5,196.9 329.7,197.7 330.8,198.1 332.0,201.2 333.2,203.6 334.3,203.7 335.5,203.9 336.7,204.5 337.9,202.8 339.0,201.3 340.2,199.0 341.4,191.7 342.5,190.3 343.7,190.3 344.9,187.1 346.0,188.2 347.2,182.4 348.4,173.5 349.5,164.9 350.7,158.1 351.9,151.9 353.0,136.8 354.2,162.8 355.4,158.1 356.6,147.5 357.7,138.6 358.9,102.0 360.1,103.2 361.2,79.6 362.4,78.7 363.6,67.8 364.7,65.9 365.9,56.7 367.1,72.6 368.2,91.1 369.4,76.7 370.6,100.5 371.7,143.4 372.9,151.3 374.1,148.5 375.3,161.6 376.4,169.8 377.6,169.4 378.8,164.7 379.9,160.9 381.1,168.8 382.3,174.7 383.4,168.9 384.6,175.5 385.8,175.7 386.9,172.9 388.1,171.5 389.3,168.8 390.4,171.5 391.6,170.5 392.8,167.4 393.9,169.9 395.1,167.0 396.3,168.8 397.5,173.6 398.6,177.9 399.8,182.5 401.0,183.6 402.1,185.7 403.3,183.4 404.5,181.6 405.6,180.1 406.8,180.4 408.0,182.7 409.1,182.2 410.3,180.2 411.5,182.1 412.6,181.3 413.8,178.0 415.0,170.2 416.2,173.1 417.3,170.8 418.5,170.2 419.7,172.8 420.8,171.5 422.0,166.9"/>
+<text x="48" y="34" font-size="9" fill="var(--muted)" font-family="inherit">463.5 USD per metric ton</text>
+<text x="48" y="242" font-size="9" fill="var(--muted)" font-family="inherit">-10.4 USD per metric ton</text>
+<text x="48" y="256" font-size="9" fill="var(--muted)" font-family="inherit">2000</text>
+<text x="422" y="256" font-size="9" text-anchor="end" fill="var(--muted)" font-family="inherit">2026</text>
+<text x="54" y="42" font-size="8.5" fill="var(--accent)" font-family="inherit">Australian thermal coal</text>
+</svg>
+  <figcaption>Figure 6: World Bank commodity prices: Australian thermal coal (2000–2026). Unit: USD per metric ton; sample: 321 monthly nominal USD price observations from 2000-01 to 2026-09; Source: World Bank Commodity Price Data (The Pink Sheet), see source [12]; reproducible data table: docs/data-verification/wb-commodity-prices-2000-2026.csv.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="psb2-mkt-053-coal-south-african-7-en-t psb2-mkt-053-coal-south-african-7-en-d" viewBox="0 0 460 280" width="100%">
+<title id="psb2-mkt-053-coal-south-african-7-en-t">World Bank commodity prices: South African thermal coal (2000–2026)</title>
+<desc id="psb2-mkt-053-coal-south-african-7-en-d">World Bank commodity prices: South African thermal coal (2000–2026), World Bank Pink Sheet monthly nominal USD price series.</desc>
+<line x1="48" y1="228" x2="422" y2="228" stroke="var(--border)" stroke-width="1"/>
+<line x1="48" y1="44" x2="48" y2="228" stroke="var(--border)" stroke-width="1"/>
+<polyline fill="none" stroke="var(--accent)" stroke-width="1.6" points="48.0,214.5 49.2,214.0 50.3,213.6 51.5,213.3 52.7,212.6 53.8,212.1 55.0,212.1 56.2,212.1 57.4,212.1 58.5,211.4 59.7,212.5 60.9,207.7 62.0,207.6 63.2,207.9 64.4,207.3 65.5,207.3 66.7,207.7 67.9,207.7 69.0,207.9 70.2,208.0 71.4,208.6 72.5,208.7 73.7,209.5 74.9,210.1 76.0,210.6 77.2,211.0 78.4,211.3 79.6,212.2 80.7,212.8 81.9,213.6 83.1,214.5 84.2,215.3 85.4,214.3 86.6,211.9 87.7,212.1 88.9,212.1 90.1,211.8 91.2,212.1 92.4,212.8 93.6,213.9 94.8,214.0 95.9,212.2 97.1,210.7 98.3,210.3 99.4,208.1 100.6,206.6 101.8,205.2 102.9,205.5 104.1,204.0 105.3,203.4 106.4,203.3 107.6,200.6 108.8,197.6 109.9,192.0 111.1,188.6 112.3,191.4 113.5,192.9 114.6,193.6 115.8,193.0 117.0,196.7 118.1,198.3 119.3,201.0 120.5,201.7 121.6,201.2 122.8,201.4 124.0,199.6 125.1,198.4 126.3,199.4 127.5,201.0 128.6,202.9 129.8,205.8 131.0,204.2 132.2,202.1 133.3,199.4 134.5,196.5 135.7,196.3 136.8,198.9 138.0,197.7 139.2,198.1 140.3,197.1 141.5,199.8 142.7,199.5 143.8,200.1 145.0,198.7 146.2,199.0 147.3,198.2 148.5,197.1 149.7,198.3 150.9,198.9 152.0,195.2 153.2,194.5 154.4,193.3 155.5,191.9 156.7,186.0 157.9,176.6 159.0,174.1 160.2,170.5 161.4,162.4 162.5,164.6 163.7,165.9 164.9,159.1 166.0,146.9 167.2,132.5 168.4,138.7 169.6,143.8 170.7,165.4 171.9,176.8 173.1,183.7 174.2,184.2 175.4,188.3 176.6,194.2 177.7,191.8 178.9,194.6 180.1,193.3 181.2,192.8 182.4,191.0 183.6,192.8 184.7,191.0 185.9,189.8 187.1,185.6 188.3,178.2 189.4,180.2 190.6,180.4 191.8,177.2 192.9,176.0 194.1,174.9 195.3,176.1 196.4,177.7 197.6,178.9 198.8,175.9 199.9,169.0 201.1,162.2 202.3,158.1 203.4,160.8 204.6,159.0 205.8,157.3 206.9,159.3 208.1,160.1 209.3,161.6 210.5,160.5 211.6,162.0 212.8,164.7 214.0,167.7 215.1,168.5 216.3,167.3 217.5,167.8 218.6,168.9 219.8,170.1 221.0,174.3 222.1,179.1 223.3,178.0 224.5,177.0 225.7,178.9 226.8,180.6 228.0,178.9 229.2,177.2 230.3,178.7 231.5,179.3 232.7,180.6 233.8,181.0 235.0,181.1 236.2,183.7 237.3,186.3 238.5,186.2 239.7,186.0 240.8,181.8 242.0,180.0 243.2,179.5 244.3,180.5 245.5,183.5 246.7,185.2 247.9,184.9 249.0,184.5 250.2,185.5 251.4,187.0 252.5,187.1 253.7,189.0 254.9,190.2 256.0,190.2 257.2,190.0 258.4,193.8 259.5,191.5 260.7,193.5 261.9,194.0 263.0,192.5 264.2,193.0 265.4,194.6 266.6,196.3 267.7,198.3 268.9,199.0 270.1,197.2 271.2,199.8 272.4,199.6 273.6,198.9 274.7,197.6 275.9,197.7 277.1,196.7 278.2,194.2 279.4,192.1 280.6,189.9 281.8,188.8 282.9,180.0 284.1,176.9 285.3,182.0 286.4,178.5 287.6,180.1 288.8,182.6 289.9,182.8 291.1,185.3 292.3,182.6 293.4,181.2 294.6,177.7 295.8,175.2 296.9,175.7 298.1,175.7 299.3,173.4 300.5,172.3 301.6,175.0 302.8,176.8 304.0,175.2 305.1,169.8 306.3,168.6 307.5,167.4 308.6,171.7 309.8,169.7 311.0,170.7 312.1,175.6 313.3,173.4 314.5,175.8 315.6,179.8 316.8,182.8 318.0,186.4 319.1,188.4 320.3,191.8 321.5,190.2 322.7,193.2 323.8,192.7 325.0,189.3 326.2,185.8 327.3,184.4 328.5,181.0 329.7,182.1 330.8,189.0 332.0,195.4 333.2,194.9 334.3,195.2 335.5,195.4 336.7,194.9 337.9,194.9 339.0,192.9 340.2,188.1 341.4,179.2 342.5,178.2 343.7,180.6 344.9,176.1 346.0,177.0 347.2,171.2 348.4,163.5 349.5,158.2 350.7,149.4 351.9,144.8 353.0,114.5 354.2,155.0 355.4,146.8 356.6,132.1 357.7,116.4 358.9,61.0 360.1,56.7 361.2,69.1 362.4,62.7 363.6,75.3 364.7,72.2 365.9,94.6 367.1,119.3 368.2,131.8 369.4,105.9 370.6,130.2 371.7,145.6 372.9,150.0 374.1,151.8 375.3,169.1 376.4,171.6 377.6,172.6 378.8,172.2 379.9,170.9 381.1,154.8 382.3,165.8 383.4,165.9 384.6,167.0 385.8,167.9 386.9,168.1 388.1,168.1 389.3,167.7 390.4,167.8 391.6,167.8 392.8,167.3 393.9,167.4 395.1,167.0 396.3,167.0 397.5,167.7 398.6,169.0 399.8,170.6 401.0,172.0 402.1,173.3 403.3,174.1 404.5,174.3 405.6,174.5 406.8,174.6 408.0,175.2 409.1,175.6 410.3,175.6 411.5,176.0 412.6,176.1 413.8,175.8 415.0,174.3 416.2,173.8 417.3,173.3 418.5,172.9 419.7,172.9 420.8,172.6 422.0,171.9"/>
+<text x="48" y="34" font-size="9" fill="var(--muted)" font-family="inherit">324.5 USD per metric ton</text>
+<text x="48" y="242" font-size="9" fill="var(--muted)" font-family="inherit">-1.2 USD per metric ton</text>
+<text x="48" y="256" font-size="9" fill="var(--muted)" font-family="inherit">2000</text>
+<text x="422" y="256" font-size="9" text-anchor="end" fill="var(--muted)" font-family="inherit">2026</text>
+<text x="54" y="42" font-size="8.5" fill="var(--accent)" font-family="inherit">South African thermal coal</text>
+</svg>
+  <figcaption>Figure 7: World Bank commodity prices: South African thermal coal (2000–2026). Unit: USD per metric ton; sample: 321 monthly nominal USD price observations from 2000-01 to 2026-09; Source: World Bank Commodity Price Data (The Pink Sheet), see source [12]; reproducible data table: docs/data-verification/wb-commodity-prices-2000-2026.csv.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="wbf-mkt-053-coal-share-8-en-t wbf-mkt-053-coal-share-8-en-d" viewBox="0 0 460 280" width="100%">
+<title id="wbf-mkt-053-coal-share-8-en-t">Electricity production from coal (% of total): five countries (1990–2024)</title>
+<desc id="wbf-mkt-053-coal-share-8-en-d">World Bank annual share of electricity produced from coal; complete annual observations for five countries from 1990 to 2024 (35 years).</desc>
+<line x1="42" y1="228" x2="422" y2="228" stroke="var(--border)" stroke-width="1"/>
+<line x1="42" y1="44" x2="42" y2="228" stroke="var(--border)" stroke-width="1"/>
+<polyline fill="none" stroke="var(--accent)" stroke-width="1.6" points="42.0,80.3 53.2,74.4 64.4,70.8 75.5,74.4 86.7,71.4 97.9,73.8 109.1,68.0 120.2,67.6 131.4,69.3 142.6,64.5 153.8,63.2 164.9,67.9 176.1,64.8 187.3,60.0 198.5,63.3 209.6,60.9 220.8,58.2 232.0,56.7 243.2,61.9 254.4,62.8 265.5,66.1 276.7,62.1 287.9,69.6 299.1,70.6 310.2,75.6 321.4,82.3 332.6,86.5 343.8,87.5 354.9,91.0 366.1,94.7 377.3,98.3 388.5,99.4 399.6,102.5 410.8,102.8 422.0,110.0"/>
+<polyline fill="none" stroke="#2f6f8f" stroke-width="1.6" points="42.0,123.7 53.2,125.0 64.4,123.5 75.5,123.0 86.7,125.2 97.9,127.6 109.1,124.8 120.2,122.2 131.4,124.7 142.6,126.1 153.8,124.3 164.9,127.3 176.1,129.6 187.3,127.9 198.5,130.2 209.6,130.0 220.8,131.6 232.0,133.5 243.2,133.2 254.4,141.8 265.5,141.0 276.7,146.8 287.9,158.2 299.1,154.7 310.2,155.5 321.4,168.3 332.6,174.8 343.8,176.0 354.9,181.4 366.1,191.4 377.3,201.6 388.5,195.5 399.6,201.0 410.8,209.7 422.0,212.1"/>
+<polyline fill="none" stroke="#8a6f2d" stroke-width="1.6" points="42.0,215.3 53.2,214.4 64.4,212.7 75.5,210.8 86.7,209.6 97.9,207.8 109.1,206.4 120.2,204.8 131.4,205.8 142.6,202.1 153.8,198.5 164.9,194.1 176.1,191.0 187.3,186.9 198.5,186.7 209.6,185.0 220.8,187.2 232.0,185.7 243.2,185.1 254.4,185.0 265.5,184.9 276.7,184.5 287.9,177.7 299.1,173.1 310.2,171.6 321.4,170.0 332.6,172.7 343.8,172.6 354.9,175.3 366.1,174.5 377.3,176.6 388.5,176.6 399.6,177.3 410.8,181.8 422.0,181.1"/>
+<polyline fill="none" stroke="#6b4c9a" stroke-width="1.6" points="42.0,110.2 53.2,109.6 64.4,114.4 75.5,113.8 86.7,115.8 97.9,118.1 109.1,119.7 120.2,123.2 131.4,121.5 142.6,126.1 153.8,123.8 164.9,127.0 176.1,125.0 187.3,126.5 198.5,130.6 209.6,135.7 220.8,138.4 232.0,135.0 243.2,143.4 254.4,145.5 265.5,146.6 276.7,143.7 287.9,141.0 299.1,138.0 310.2,141.4 321.4,145.2 332.6,149.4 343.8,157.3 354.9,160.6 366.1,178.1 377.3,190.0 388.5,179.2 399.6,171.5 410.8,188.6 422.0,196.0"/>
+<polyline fill="none" stroke="#3f7d4f" stroke-width="1.6" points="42.0,93.9 53.2,89.7 64.4,87.0 75.5,82.1 86.7,87.5 97.9,82.2 109.1,80.6 120.2,84.2 131.4,89.3 142.6,88.2 153.8,85.4 164.9,83.0 176.1,82.3 187.3,86.5 198.5,87.2 209.6,89.3 220.8,89.8 232.0,92.7 243.2,86.7 254.4,89.2 265.5,88.2 276.7,88.0 287.9,77.4 299.1,75.4 310.2,71.2 321.4,68.4 332.6,69.7 343.8,71.2 354.9,70.9 366.1,75.9 377.3,79.5 388.5,79.2 399.6,78.8 410.8,73.9 422.0,77.3"/>
+<text x="42" y="36" font-size="9" fill="var(--muted)" font-family="inherit">86.3 %</text>
+<text x="42" y="242" font-size="9" fill="var(--muted)" font-family="inherit">9 %</text>
+<text x="42" y="256" font-size="9" fill="var(--muted)" font-family="inherit">1990</text>
+<text x="422" y="256" font-size="9" text-anchor="end" fill="var(--muted)" font-family="inherit">2024</text>
+<text x="48" y="42" font-size="8.5" fill="var(--accent)" font-family="inherit">China</text>
+<text x="120" y="42" font-size="8.5" fill="#2f6f8f" font-family="inherit">United States</text>
+<text x="192" y="42" font-size="8.5" fill="#8a6f2d" font-family="inherit">Japan</text>
+<text x="264" y="42" font-size="8.5" fill="#6b4c9a" font-family="inherit">Germany</text>
+<text x="336" y="42" font-size="8.5" fill="#3f7d4f" font-family="inherit">India</text>
+</svg>
+  <figcaption>Figure 8: Electricity production from coal (% of total): five countries (1990–2024). Unit: %; sample: 5 countries, complete annual series from 1990 to 2024, 35 annual observations (China, United States, Japan, Germany, India); Source: World Bank Open Data (EG.ELC.COAL.ZS), see source [13]; reproducible data table: docs/data-verification/wb-mkt-053-coal-share.csv.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="wbf-mkt-053-gas-share-9-en-t wbf-mkt-053-gas-share-9-en-d" viewBox="0 0 460 280" width="100%">
+<title id="wbf-mkt-053-gas-share-9-en-t">Electricity production from natural gas (% of total): five countries (1990–2024)</title>
+<desc id="wbf-mkt-053-gas-share-9-en-d">World Bank annual share of electricity produced from natural gas; complete annual observations for five countries from 1990 to 2024 (35 years).</desc>
+<line x1="42" y1="228" x2="422" y2="228" stroke="var(--border)" stroke-width="1"/>
+<line x1="42" y1="44" x2="42" y2="228" stroke="var(--border)" stroke-width="1"/>
+<polyline fill="none" stroke="var(--accent)" stroke-width="1.6" points="42.0,214.6 53.2,214.9 64.4,215.0 75.5,214.9 86.7,215.0 97.9,215.1 109.1,215.3 120.2,213.6 131.4,214.3 142.6,214.8 153.8,214.7 164.9,215.0 176.1,215.3 187.3,215.2 198.5,215.0 209.6,214.4 220.8,213.1 232.0,212.4 243.2,212.5 254.4,210.4 265.5,209.3 276.7,208.6 287.9,208.8 299.1,208.9 310.2,208.8 321.4,206.9 332.6,205.9 343.8,206.0 354.9,205.3 366.1,205.5 377.3,204.8 388.5,204.5 399.6,205.0 410.8,205.0 422.0,204.9"/>
+<polyline fill="none" stroke="#2f6f8f" stroke-width="1.6" points="42.0,171.4 53.2,169.8 64.4,167.2 75.5,167.4 86.7,162.7 97.9,160.4 109.1,167.0 120.2,164.5 131.4,161.1 142.6,159.8 153.8,157.1 164.9,151.7 176.1,149.7 187.3,154.1 198.5,150.0 209.6,147.3 220.8,142.1 232.0,136.7 243.2,137.4 254.4,130.5 265.5,128.3 276.7,125.3 287.9,104.8 299.1,114.5 310.2,115.0 321.4,96.0 332.6,92.1 343.8,98.2 354.9,87.3 366.1,75.0 377.3,67.0 388.5,74.9 399.6,69.8 410.8,57.8 422.0,57.5"/>
+<polyline fill="none" stroke="#8a6f2d" stroke-width="1.6" points="42.0,143.4 53.2,140.6 64.4,141.4 75.5,142.3 86.7,141.3 97.9,141.5 109.1,138.2 120.2,136.2 131.4,132.8 142.6,127.5 153.8,126.1 164.9,124.7 176.1,124.8 187.3,120.5 198.5,126.9 209.6,133.3 220.8,125.2 232.0,119.3 243.2,116.2 254.4,112.7 265.5,108.9 276.7,76.8 287.9,68.1 299.1,64.9 310.2,56.7 321.4,64.6 332.6,61.0 343.8,67.4 354.9,72.3 366.1,76.0 377.3,69.6 388.5,86.7 399.6,88.3 410.8,91.9 422.0,94.7"/>
+<polyline fill="none" stroke="#6b4c9a" stroke-width="1.6" points="42.0,188.4 53.2,191.0 64.4,193.1 75.5,191.4 86.7,187.5 97.9,185.9 109.1,183.6 120.2,182.2 131.4,179.7 142.6,178.8 153.8,181.8 164.9,178.6 176.1,181.1 187.3,176.5 198.5,177.0 209.6,171.4 220.8,170.9 232.0,169.3 243.2,163.0 254.4,164.2 265.5,162.3 276.7,162.4 287.9,169.5 299.1,175.5 310.2,178.7 321.4,179.5 332.6,168.4 343.8,165.5 354.9,167.0 366.1,159.7 377.3,153.0 388.5,154.3 399.6,161.6 410.8,155.1 422.0,149.7"/>
+<polyline fill="none" stroke="#3f7d4f" stroke-width="1.6" points="42.0,203.3 53.2,200.3 64.4,197.8 75.5,197.3 86.7,194.8 97.9,189.6 109.1,188.5 120.2,183.6 131.4,178.1 142.6,174.7 153.8,178.5 164.9,179.8 176.1,176.8 187.3,173.3 198.5,173.4 209.6,176.0 220.8,177.1 232.0,172.1 243.2,177.3 254.4,167.9 265.5,174.4 276.7,176.9 287.9,188.2 299.1,196.8 310.2,198.9 321.4,197.8 332.6,197.7 343.8,197.7 354.9,200.2 366.1,200.0 377.3,200.0 388.5,201.8 399.6,204.9 410.8,204.9 422.0,205.4"/>
+<text x="42" y="36" font-size="9" fill="var(--muted)" font-family="inherit">45.5 %</text>
+<text x="42" y="242" font-size="9" fill="var(--muted)" font-family="inherit">-3.1 %</text>
+<text x="42" y="256" font-size="9" fill="var(--muted)" font-family="inherit">1990</text>
+<text x="422" y="256" font-size="9" text-anchor="end" fill="var(--muted)" font-family="inherit">2024</text>
+<text x="48" y="42" font-size="8.5" fill="var(--accent)" font-family="inherit">China</text>
+<text x="120" y="42" font-size="8.5" fill="#2f6f8f" font-family="inherit">United States</text>
+<text x="192" y="42" font-size="8.5" fill="#8a6f2d" font-family="inherit">Japan</text>
+<text x="264" y="42" font-size="8.5" fill="#6b4c9a" font-family="inherit">Germany</text>
+<text x="336" y="42" font-size="8.5" fill="#3f7d4f" font-family="inherit">India</text>
+</svg>
+  <figcaption>Figure 9: Electricity production from natural gas (% of total): five countries (1990–2024). Unit: %; sample: 5 countries, complete annual series from 1990 to 2024, 35 annual observations (China, United States, Japan, Germany, India); Source: World Bank Open Data (EG.ELC.NGAS.ZS), see source [14]; reproducible data table: docs/data-verification/wb-mkt-053-gas-share.csv.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="wbf-mkt-053-nuclear-share-10-en-t wbf-mkt-053-nuclear-share-10-en-d" viewBox="0 0 460 280" width="100%">
+<title id="wbf-mkt-053-nuclear-share-10-en-t">Electricity production from nuclear sources (% of total): five countries (1990–2023)</title>
+<desc id="wbf-mkt-053-nuclear-share-10-en-d">World Bank annual share of electricity produced from nuclear sources; complete annual observations for five countries from 1990 to 2023 (34 years).</desc>
+<line x1="42" y1="228" x2="422" y2="228" stroke="var(--border)" stroke-width="1"/>
+<line x1="42" y1="44" x2="42" y2="228" stroke="var(--border)" stroke-width="1"/>
+<polyline fill="none" stroke="var(--accent)" stroke-width="1.6" points="42.0,215.3 53.5,215.3 65.0,215.3 76.5,214.4 88.1,207.5 99.6,209.0 111.1,208.8 122.6,209.1 134.1,209.4 145.6,209.4 157.2,209.2 168.7,209.5 180.2,207.8 191.7,204.1 203.2,204.0 214.7,204.9 226.2,205.9 237.8,206.0 249.3,205.6 260.8,206.0 272.3,206.7 283.8,206.3 295.3,205.7 306.8,205.2 318.4,204.1 329.9,201.0 341.4,198.4 352.9,197.1 364.4,195.0 375.9,192.5 387.5,192.1 399.0,192.0 410.5,192.3 422.0,193.1"/>
+<polyline fill="none" stroke="#2f6f8f" stroke-width="1.6" points="42.0,121.8 53.5,117.7 65.0,117.2 76.5,122.0 88.1,119.1 99.6,117.2 111.1,119.6 122.6,126.6 134.1,123.5 145.6,117.8 157.2,118.4 168.7,114.4 180.2,117.6 191.7,120.3 203.2,119.4 214.7,122.4 226.2,121.9 237.8,120.6 249.3,120.9 260.8,117.7 272.3,121.0 283.8,122.4 295.3,123.4 306.8,121.4 318.4,121.1 329.9,120.7 341.4,119.7 352.9,119.0 364.4,122.4 375.9,120.8 387.5,120.2 399.0,124.0 410.5,127.3 422.0,126.0"/>
+<polyline fill="none" stroke="#8a6f2d" stroke-width="1.6" points="42.0,101.0 53.5,98.4 65.0,93.7 76.5,80.7 88.1,78.6 99.6,70.6 111.1,68.2 122.6,63.5 134.1,56.7 145.6,66.6 157.2,66.9 168.7,65.4 180.2,79.3 191.7,103.7 203.2,87.6 214.7,80.0 226.2,81.1 237.8,101.6 249.3,100.7 260.8,89.0 272.3,94.1 283.8,170.2 295.3,208.2 306.8,211.2 318.4,215.3 329.9,210.9 341.4,207.0 352.9,200.3 364.4,185.4 375.9,185.1 387.5,196.6 399.0,182.1 410.5,188.2 422.0,174.1"/>
+<polyline fill="none" stroke="#6b4c9a" stroke-width="1.6" points="42.0,78.9 53.5,81.0 65.0,69.9 76.5,72.0 88.1,75.1 99.6,75.1 111.1,73.5 122.6,63.3 134.1,72.3 145.6,64.9 157.2,70.5 168.7,71.5 180.2,77.0 191.7,82.0 203.2,82.3 214.7,86.5 226.2,86.7 237.8,107.5 249.3,101.3 260.8,104.0 272.3,106.0 283.8,128.6 295.3,137.4 306.8,140.3 318.4,139.2 329.9,145.6 341.4,151.3 352.9,157.8 364.4,156.9 375.9,154.4 387.5,160.2 399.0,157.9 410.5,185.8 422.0,208.5"/>
+<polyline fill="none" stroke="#3f7d4f" stroke-width="1.6" points="42.0,204.9 53.5,206.7 65.0,205.4 76.5,207.9 88.1,208.1 99.6,205.9 111.1,205.1 122.6,204.7 134.1,203.5 145.6,203.2 157.2,200.5 168.7,198.8 180.2,199.5 191.7,201.6 203.2,202.9 214.7,203.3 226.2,203.2 237.8,205.1 249.3,206.6 260.8,205.2 272.3,202.0 283.8,200.3 295.3,200.8 306.8,201.1 318.4,201.5 329.9,201.7 341.4,202.3 352.9,202.8 364.4,203.7 375.9,201.4 387.5,201.5 399.0,201.1 410.5,202.9 422.0,203.3"/>
+<text x="42" y="36" font-size="9" fill="var(--muted)" font-family="inherit">34.8 %</text>
+<text x="42" y="242" font-size="9" fill="var(--muted)" font-family="inherit">-2.6 %</text>
+<text x="42" y="256" font-size="9" fill="var(--muted)" font-family="inherit">1990</text>
+<text x="422" y="256" font-size="9" text-anchor="end" fill="var(--muted)" font-family="inherit">2023</text>
+<text x="48" y="42" font-size="8.5" fill="var(--accent)" font-family="inherit">China</text>
+<text x="120" y="42" font-size="8.5" fill="#2f6f8f" font-family="inherit">United States</text>
+<text x="192" y="42" font-size="8.5" fill="#8a6f2d" font-family="inherit">Japan</text>
+<text x="264" y="42" font-size="8.5" fill="#6b4c9a" font-family="inherit">Germany</text>
+<text x="336" y="42" font-size="8.5" fill="#3f7d4f" font-family="inherit">India</text>
+</svg>
+  <figcaption>Figure 10: Electricity production from nuclear sources (% of total): five countries (1990–2023). Unit: %; sample: 5 countries, complete annual series from 1990 to 2023, 34 annual observations (China, United States, Japan, Germany, India); Source: World Bank Open Data (EG.ELC.NUCL.ZS), see source [15]; reproducible data table: docs/data-verification/wb-mkt-053-nuclear-share.csv.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="wbf-mkt-053-hydro-share-11-en-t wbf-mkt-053-hydro-share-11-en-d" viewBox="0 0 460 280" width="100%">
+<title id="wbf-mkt-053-hydro-share-11-en-t">Electricity production from hydroelectric sources (% of total): five countries (1990–2024)</title>
+<desc id="wbf-mkt-053-hydro-share-11-en-d">World Bank annual share of electricity produced from hydroelectric sources; complete annual observations for five countries from 1990 to 2024 (35 years).</desc>
+<line x1="42" y1="228" x2="422" y2="228" stroke="var(--border)" stroke-width="1"/>
+<line x1="42" y1="44" x2="42" y2="228" stroke="var(--border)" stroke-width="1"/>
+<polyline fill="none" stroke="var(--accent)" stroke-width="1.6" points="42.0,89.2 53.2,103.6 64.4,110.2 75.5,106.2 86.7,106.8 97.9,100.2 109.1,111.5 120.2,112.6 131.4,108.4 142.6,118.7 153.8,118.9 164.9,101.6 176.1,111.4 187.3,130.5 198.5,121.6 209.6,122.8 220.8,127.8 232.0,131.0 243.2,115.4 254.4,117.7 265.5,113.3 276.7,130.7 287.9,111.0 299.1,115.2 310.2,103.7 321.4,97.3 332.6,98.8 343.8,108.2 354.9,112.6 366.1,111.6 377.3,111.1 388.5,125.1 399.6,128.6 410.8,141.5 422.0,137.5"/>
+<polyline fill="none" stroke="#2f6f8f" stroke-width="1.6" points="42.0,174.2 53.2,170.8 64.4,178.9 75.5,174.9 86.7,180.1 97.9,170.9 109.1,164.8 120.2,168.9 131.4,178.5 142.6,183.4 153.8,189.7 164.9,199.7 176.1,187.5 187.3,185.3 198.5,188.0 209.6,189.4 220.8,186.1 232.0,193.9 243.2,193.0 254.4,188.0 265.5,192.4 276.7,182.1 287.9,189.3 299.1,190.9 310.2,192.8 321.4,194.3 332.6,190.8 343.8,184.6 354.9,188.1 366.1,188.4 377.3,187.2 388.5,194.4 399.6,194.9 410.8,196.1 422.0,197.7"/>
+<polyline fill="none" stroke="#8a6f2d" stroke-width="1.6" points="42.0,158.1 53.2,152.4 64.4,166.2 75.5,153.6 86.7,182.2 97.9,171.5 109.1,175.2 120.2,168.8 131.4,167.0 142.6,173.2 153.8,173.6 164.9,174.5 176.1,177.1 187.3,167.9 198.5,170.5 209.6,183.1 220.8,175.9 232.0,186.2 243.2,185.0 254.4,183.8 265.5,183.4 276.7,179.6 287.9,184.4 299.1,183.8 310.2,180.9 321.4,176.9 332.6,181.5 343.8,178.3 354.9,179.4 366.1,178.2 377.3,177.0 388.5,178.0 399.6,178.2 410.8,178.0 422.0,179.1"/>
+<polyline fill="none" stroke="#6b4c9a" stroke-width="1.6" points="42.0,214.3 53.2,215.3 64.4,211.7 75.5,210.5 86.7,207.5 97.9,204.7 109.1,205.4 120.2,212.9 131.4,212.7 142.6,209.8 153.8,207.6 164.9,206.5 176.1,205.7 187.3,213.1 198.5,209.2 209.6,209.5 220.8,209.9 232.0,208.5 243.2,210.4 254.4,210.3 265.5,208.9 276.7,212.6 287.9,208.1 299.1,207.6 310.2,210.9 321.4,212.5 332.6,211.2 343.8,211.3 354.9,213.4 366.1,209.6 377.3,208.4 388.5,209.7 399.6,210.8 410.8,203.1 422.0,197.4"/>
+<polyline fill="none" stroke="#3f7d4f" stroke-width="1.6" points="42.0,56.7 53.2,69.4 64.4,84.7 75.5,93.8 86.7,81.3 97.9,111.8 109.1,123.5 120.2,121.7 131.4,116.7 142.6,128.9 153.8,142.2 164.9,146.4 176.1,155.3 187.3,146.9 198.5,141.1 209.6,127.4 220.8,124.0 232.0,124.2 243.2,136.3 254.4,148.3 265.5,145.3 276.7,141.0 287.9,156.6 299.1,147.6 310.2,158.1 321.4,166.2 332.6,169.5 343.8,171.2 354.9,171.0 366.1,163.1 377.3,163.1 388.5,167.2 399.6,170.0 410.8,186.5 422.0,183.6"/>
+<text x="42" y="36" font-size="9" fill="var(--muted)" font-family="inherit">26.5 %</text>
+<text x="42" y="242" font-size="9" fill="var(--muted)" font-family="inherit">1.8 %</text>
+<text x="42" y="256" font-size="9" fill="var(--muted)" font-family="inherit">1990</text>
+<text x="422" y="256" font-size="9" text-anchor="end" fill="var(--muted)" font-family="inherit">2024</text>
+<text x="48" y="42" font-size="8.5" fill="var(--accent)" font-family="inherit">China</text>
+<text x="120" y="42" font-size="8.5" fill="#2f6f8f" font-family="inherit">United States</text>
+<text x="192" y="42" font-size="8.5" fill="#8a6f2d" font-family="inherit">Japan</text>
+<text x="264" y="42" font-size="8.5" fill="#6b4c9a" font-family="inherit">Germany</text>
+<text x="336" y="42" font-size="8.5" fill="#3f7d4f" font-family="inherit">India</text>
+</svg>
+  <figcaption>Figure 11: Electricity production from hydroelectric sources (% of total): five countries (1990–2024). Unit: %; sample: 5 countries, complete annual series from 1990 to 2024, 35 annual observations (China, United States, Japan, Germany, India); Source: World Bank Open Data (EG.ELC.HYRO.ZS), see source [16]; reproducible data table: docs/data-verification/wb-mkt-053-hydro-share.csv.</figcaption>
+</figure>
+
+<figure>
+  <svg role="img" aria-labelledby="wbf-mkt-053-renewables-share-12-en-t wbf-mkt-053-renewables-share-12-en-d" viewBox="0 0 460 280" width="100%">
+<title id="wbf-mkt-053-renewables-share-12-en-t">Electricity production from renewable sources excluding hydro (% of total): five countries (1990–2021)</title>
+<desc id="wbf-mkt-053-renewables-share-12-en-d">World Bank annual share of electricity produced from renewable sources excluding hydro; complete annual observations for five countries from 1990 to 2021 (32 years).</desc>
+<line x1="42" y1="228" x2="422" y2="228" stroke="var(--border)" stroke-width="1"/>
+<line x1="42" y1="44" x2="42" y2="228" stroke="var(--border)" stroke-width="1"/>
+<polyline fill="none" stroke="var(--accent)" stroke-width="1.6" points="42.0,211.0 54.3,211.0 66.5,211.0 78.8,211.0 91.0,210.8 103.3,209.9 115.5,210.4 127.8,210.0 140.1,210.1 152.3,210.1 164.6,210.1 176.8,210.2 189.1,210.2 201.4,210.3 213.6,210.3 225.9,210.0 238.1,209.7 250.4,209.2 262.6,208.1 274.9,206.3 287.2,204.8 299.4,203.3 311.7,201.0 323.9,198.7 336.2,197.2 348.5,193.6 360.7,188.3 373.0,183.6 385.2,178.3 397.5,174.7 409.7,170.4 422.0,162.0"/>
+<polyline fill="none" stroke="#2f6f8f" stroke-width="1.6" points="42.0,201.5 54.3,206.3 66.5,205.3 78.8,205.2 91.0,205.3 103.3,206.1 115.5,206.2 127.8,206.4 140.1,206.7 152.3,206.2 164.6,203.8 176.8,203.9 189.1,203.4 201.4,203.4 213.6,203.1 225.9,202.7 238.1,201.9 250.4,201.2 262.6,199.3 274.9,197.1 287.2,195.5 299.4,192.8 311.7,190.2 323.9,187.0 336.2,184.7 348.5,183.0 360.7,178.6 373.0,174.0 385.2,172.7 397.5,169.6 409.7,162.6 422.0,157.6"/>
+<polyline fill="none" stroke="#8a6f2d" stroke-width="1.6" points="42.0,210.5 54.3,211.1 66.5,210.5 78.8,212.0 91.0,210.5 103.3,210.4 115.5,209.6 127.8,210.2 140.1,210.5 152.3,210.0 164.6,206.4 176.8,206.3 189.1,206.2 201.4,205.7 213.6,205.5 225.9,204.2 238.1,204.0 250.4,203.8 262.6,203.7 274.9,203.5 287.2,203.6 299.4,202.5 311.7,201.6 323.9,198.9 336.2,194.7 348.5,189.8 360.7,185.5 373.0,181.4 385.2,177.5 397.5,172.3 409.7,166.4 422.0,162.8"/>
+<polyline fill="none" stroke="#6b4c9a" stroke-width="1.6" points="42.0,211.5 54.3,212.2 66.5,212.1 78.8,211.9 91.0,211.4 103.3,211.3 115.5,211.1 127.8,209.5 140.1,208.5 152.3,207.4 164.6,201.9 176.8,201.2 189.1,197.1 201.4,193.3 213.6,188.1 225.9,184.2 238.1,179.7 250.4,170.5 262.6,167.1 274.9,161.8 287.2,160.3 299.4,144.8 311.7,137.4 323.9,133.8 336.2,124.2 348.5,111.1 360.7,111.8 373.0,96.5 385.2,89.3 397.5,72.3 409.7,56.7 422.0,75.1"/>
+<polyline fill="none" stroke="#3f7d4f" stroke-width="1.6" points="42.0,211.0 54.3,211.0 66.5,210.9 78.8,210.9 91.0,210.8 103.3,210.5 115.5,210.2 127.8,210.2 140.1,210.2 152.3,209.3 164.6,208.1 176.8,207.6 189.1,206.1 201.4,215.3 213.6,213.1 225.9,214.5 238.1,210.1 250.4,206.4 262.6,199.4 274.9,199.9 287.2,203.0 299.4,203.9 311.7,192.3 323.9,200.5 336.2,193.0 348.5,192.6 360.7,195.8 373.0,192.8 385.2,189.6 397.5,186.8 409.7,175.6 422.0,175.9"/>
+<text x="42" y="36" font-size="9" fill="var(--muted)" font-family="inherit">43.8 %</text>
+<text x="42" y="242" font-size="9" fill="var(--muted)" font-family="inherit">-4.4 %</text>
+<text x="42" y="256" font-size="9" fill="var(--muted)" font-family="inherit">1990</text>
+<text x="422" y="256" font-size="9" text-anchor="end" fill="var(--muted)" font-family="inherit">2021</text>
+<text x="48" y="42" font-size="8.5" fill="var(--accent)" font-family="inherit">China</text>
+<text x="120" y="42" font-size="8.5" fill="#2f6f8f" font-family="inherit">United States</text>
+<text x="192" y="42" font-size="8.5" fill="#8a6f2d" font-family="inherit">Japan</text>
+<text x="264" y="42" font-size="8.5" fill="#6b4c9a" font-family="inherit">Germany</text>
+<text x="336" y="42" font-size="8.5" fill="#3f7d4f" font-family="inherit">India</text>
+</svg>
+  <figcaption>Figure 12: Electricity production from renewable sources excluding hydro (% of total): five countries (1990–2021). Unit: %; sample: 5 countries, complete annual series from 1990 to 2021, 32 annual observations (China, United States, Japan, Germany, India); Source: World Bank Open Data (EG.ELC.RNWX.ZS), see source [11]; reproducible data table: docs/data-verification/wb-mkt-053-renewables-share.csv.</figcaption>
+</figure>
+
+<h2 id="section-16">Exercises</h2>
+<ol>
+<li>Explain &quot;marginal pricing&quot; in three sentences and give a small case where it does not apply.</li>
+<li>Convert &quot;marginal pricing&quot; to another unit and say how the denominator changes the conclusion.</li>
+<li>Write the institutional boundary of &quot;capacity market&quot; and name two excluded entities.</li>
+<li>Use &quot;Negative electricity price&quot; to build a counterexample where the normal-range conclusion fails.</li>
+<li>In &quot;Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices&quot;: Take one number from the article and check its base period and unit at the source.</li>
+<li>In &quot;Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices&quot;: Turn the four data checks into a table with one example of your own.</li>
+<li>In &quot;Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices&quot;: If you switch to an independent source, which order of magnitude is most likely to change?</li>
+<li>In &quot;Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices&quot;: Against another main article in the module, which question does this piece answer better?</li>
+<li>In &quot;Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices&quot;: Explain the conclusion to a non-specialist in 200 words, including one condition.</li>
+<li>In &quot;Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices&quot;: List two observable signals that would invalidate the conclusion.</li>
+<li><strong>Counterfactual arithmetic.</strong> Choose one key parameter in &quot;Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices&quot;, raise or lower it, rewrite the associated number chain or outcome, and say which registered source justifies the replacement.</li>
+<li><strong>Misreading repair.</strong> Choose one common misreading about &quot;marginal pricing&quot; from the boundaries section, and show with a counterexample or an order-of-magnitude estimate why it fails.</li>
+<li><strong>Source check (advanced).</strong> In &quot;Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices&quot;, which claim does registered core source [1] (&quot;Asset Allocation and Diversification&quot;) support? State the claim and give two checks for the source&#39;s currency and definition.</li>
+<li><strong>Cross-article synthesis (advanced).</strong> The Related section notes: Suggested reading: MKT-013, MKT-014. Using the core concepts of &quot;Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices&quot;, explain this connection and state one difference in question, evidence or boundary between this article and one of the related articles.</li>
+</ol>
+<details>
+<summary>Suggested answers</summary>
+
+<p><strong>13.</strong> Reference answer: source [1] is FINRA, &quot;Asset Allocation and Diversification&quot; (<a href="https://www.finra.org/investors/investing/investing-basics/asset-allocation-diversification" rel="noopener noreferrer">https://www.finra.org/investors/investing/investing-basics/asset-allocation-diversification</a>, accessed 2026-11-25), registered as a core source; its supported claim is row [1] of the source-to-claim map — answers should state that claim in their own words and say whether it is a definition, statistical measure or institutional background. Currency and definition checks: (1) compare the access date with the reference period or clause version cited in the article; (2) re-open the source page to confirm the indicator code, units or clause wording have not changed, and if they have, re-check the claim against the source-to-claim map.</p>
+<p><strong>14.</strong> Reference answer: Suggested reading: MKT-013, MKT-014. In light of the article&#39;s core idea: &quot;marginal pricing&quot; has at least three common definitions: a stock, a flow and a ratio.  Also state the boundary or counterexample: &quot;marginal pricing&quot; has at least three common definitions: a stock, a flow and a ratio.  The difference from a related article can lie in the object of study, data or sample definition, or the conditions under which the conclusion travels; credit any answer consistent with the texts.</p>
+</details>
+
+<h2 id="section-17">Archival and documentary photographs</h2>
+<p>These photographs supplement the objects, institutions or historical background discussed above. They come from open-licence sources that permit commercial reuse and adaptation; they support the text and do not replace its explanatory or data figures.</p>
+<figure class="photo-figure" id="photo-PH-MKT-053-01">
+  <picture>
+    <source type="image/webp" srcset="/photos/PH-MKT-053-01/PH-MKT-053-01-640.webp 640w, /photos/PH-MKT-053-01/PH-MKT-053-01-1024.webp 1024w" sizes="(max-width: 720px) 100vw, 720px">
+    <img src="/photos/PH-MKT-053-01/PH-MKT-053-01-1024.webp" alt="Documentary photograph of oil, gas and electricity infrastructure" width="1024" height="438" loading="lazy" decoding="async">
+  </picture>
+  <figcaption>Photo 1: oil, gas and electricity infrastructure. Documentary photograph (source date: 2021-05-11); see the original source page for date and location. <span class="photo-credit">Author: Svtk44; source: Wikimedia Commons; licence: CC BY-SA 4.0; cropped, resized and converted to WebP. · <a href="https://commons.wikimedia.org/wiki/File:Yaroslavnefteorgsintez_oil_refinery_plant_southern_block.jpg" rel="noopener noreferrer">source page</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener noreferrer">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
+<figure class="photo-figure" id="photo-PH-MKT-053-02">
+  <picture>
+    <source type="image/webp" srcset="/photos/PH-MKT-053-02/PH-MKT-053-02-640.webp 640w, /photos/PH-MKT-053-02/PH-MKT-053-02-1024.webp 1024w" sizes="(max-width: 720px) 100vw, 720px">
+    <img src="/photos/PH-MKT-053-02/PH-MKT-053-02-1024.webp" alt="Documentary photograph of oil, gas and electricity infrastructure" width="1024" height="768" loading="lazy" decoding="async">
+  </picture>
+  <figcaption>Photo 2: oil, gas and electricity infrastructure. Documentary photograph (source date: 2024-08-20); see the original source page for date and location. <span class="photo-credit">Author: Entbert; source: Wikimedia Commons; licence: CC BY-SA 4.0; cropped, resized and converted to WebP. · <a href="https://commons.wikimedia.org/wiki/File:Karlsruhe_MiRO_railway_gate_2024-08-20.jpg" rel="noopener noreferrer">source page</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener noreferrer">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
+<figure class="photo-figure" id="photo-PH-MKT-053-03">
+  <picture>
+    <source type="image/webp" srcset="/photos/PH-MKT-053-03/PH-MKT-053-03-640.webp 640w, /photos/PH-MKT-053-03/PH-MKT-053-03-1024.webp 1024w" sizes="(max-width: 720px) 100vw, 720px">
+    <img src="/photos/PH-MKT-053-03/PH-MKT-053-03-1024.webp" alt="Documentary photograph: oil, gas and electricity infrastructure" width="1024" height="683" loading="lazy" decoding="async">
+  </picture>
+  <figcaption>Photo 3: oil, gas and electricity infrastructure. Documentary photograph (source date: 2022-01-18 10:22:53); see the original source page for date and location. <span class="photo-credit">Author: Tdorante10; source: Wikimedia Commons; licence: CC BY-SA 4.0; cropped, resized and converted to WebP. · <a href="https://commons.wikimedia.org/wiki/File:Bayway_Refinery_td_(2022-01-18)_04.jpg" rel="noopener noreferrer">source page</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="noopener noreferrer">CC BY-SA 4.0</a></span></figcaption>
+</figure>
+
+<h2 id="section-18">Advanced review note</h2>
+<p>As an advanced entry, &quot;Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices&quot; should be reviewed by separating mechanism from evidence: confirm the claims and measurement conventions supported by each source (FINRA; CFTC; IFRS Foundation; EIA; U.S. Energy Information Administration; Intercontinental Exchange), match the figures with the text, and check whether the conclusion exceeds the sample, institutional setting or time window. Record the source version, figure numbers and conditions under which the conclusion could fail so the next editor can reproduce the check. If any source or figure changes, update the corresponding paragraph and refresh the content digest.</p>
+<h2 id="section-19">Extended check</h2>
+<p>For an extended check, compare &quot;Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices&quot; with the recommended reading (MKT-013, MKT-014) and the topic tags (marginal pricing, capacity market, Negative electricity price). Check whether the same mechanism receives consistent wording under different institutional settings and record any difference in the review note.</p>
+<h2 id="section-20">Learning objectives and review path</h2>
+<p>The registered learning objectives for this entry are collected below so that review can check each one against the text, figures and sources. Every objective should have a corresponding explanation, example or data point in the body rather than a vocabulary definition alone.</p>
+<ul>
+<li>Explain the definition, unit and denominator of marginal pricing.</li>
+<li>Place capacity market inside its institutional boundary.</li>
+<li>Use Negative electricity price to decide when the conclusion fails.</li>
+</ul>
+<p>For review, tick each objective against its paragraph and supporting figure or source in order; if an objective cannot be matched, tighten the claim or add the missing explanation.</p>
+<h2 id="section-21">Source-to-claim map</h2>
+<p>This table maps each registered source to the claim it supports, so readers can check each item in order. Numbering matches the source list below; it adds no new sources and does not use one source to support claims it does not cover.</p>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Claim supported</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>[1] FINRA</td>
+<td>Used to check the definition, institution or measurement convention behind &quot;marginal pricing&quot;; the article does not treat material absent from the source as fact.</td>
+</tr>
+<tr>
+<td>[2] CFTC</td>
+<td>Used to check the definition, institution or measurement convention behind &quot;marginal pricing&quot;; the article does not treat material absent from the source as fact.</td>
+</tr>
+<tr>
+<td>[3] IFRS Foundation</td>
+<td>Used to check the definition, institution or measurement convention behind &quot;marginal pricing&quot;; the article does not treat material absent from the source as fact.</td>
+</tr>
+<tr>
+<td>[4] EIA</td>
+<td>Used to check the definition, institution or measurement convention behind &quot;marginal pricing&quot;; the article does not treat material absent from the source as fact.</td>
+</tr>
+<tr>
+<td>[5] U.S. Energy Information Administration</td>
+<td>Background further-reading source from the same module (MKT-M08) for comparing institutions, measurement conventions or terminology; it is not used to support new figures or causal claims in this article.</td>
+</tr>
+<tr>
+<td>[6] Intercontinental Exchange</td>
+<td>Background further-reading source from the same module (MKT-M08) for comparing institutions, measurement conventions or terminology; it is not used to support new figures or causal claims in this article.</td>
+</tr>
+<tr>
+<td>[7] World Bank</td>
+<td>The World Bank World Development Indicators series “Electric power consumption (kWh per capita)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources.</td>
+</tr>
+<tr>
+<td>[8] World Bank</td>
+<td>The World Bank Open Data indicator “Electricity production from oil sources (% of total)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources.</td>
+</tr>
+<tr>
+<td>[9] World Bank</td>
+<td>The World Bank Open Data indicator “Renewable electricity output (% of total electricity output)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources.</td>
+</tr>
+<tr>
+<td>[10] World Bank</td>
+<td>The World Bank Open Data indicator “Electricity production from renewable sources, excluding hydroelectric (kWh)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources.</td>
+</tr>
+<tr>
+<td>[11] World Bank</td>
+<td>The World Bank Open Data indicator “Electricity production from renewable sources, excluding hydroelectric (% of total)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources.</td>
+</tr>
+<tr>
+<td>[12] World Bank Commodity Price Data (The Pink Sheet)</td>
+<td>Used to check monthly nominal USD prices for Australian and South African thermal coal; coal prices provide fuel-input context for marginal electricity costing, not electricity price estimates.</td>
+</tr>
+<tr>
+<td>[13] World Bank</td>
+<td>Used to show the long-run structure of coal-fired electricity generation in five countries as fuel-mix context for merit-order and marginal-cost discussion; generation mix is not a marginal-price estimate.</td>
+</tr>
+<tr>
+<td>[14] World Bank</td>
+<td>Used to show the natural-gas share of electricity generation and the role of gas in peaking and marginal pricing; contains no price or capacity-market clearing estimates.</td>
+</tr>
+<tr>
+<td>[15] World Bank</td>
+<td>Used to show the nuclear share of electricity generation; nuclear power typically runs as baseload and is not described as the marginal unit; the complete series ends in 2023.</td>
+</tr>
+<tr>
+<td>[16] World Bank</td>
+<td>Used to show the hydropower share of electricity generation; hydropower depends on water inflows and seasonality, so the caption presents annual generation structure without attributing yearly swings.</td>
+</tr>
+</tbody></table>
+<h2 id="section-22">Sources</h2>
+<ol>
+<li>FINRA. <em>Asset Allocation and Diversification</em>. FINRA. <a href="https://www.finra.org/investors/investing/investing-basics/asset-allocation-diversification" rel="noopener noreferrer">https://www.finra.org/investors/investing/investing-basics/asset-allocation-diversification</a> (accessed 2026-11-25)</li>
+<li>U.S. Commodity Futures Trading Commission. <em>Basics of Futures Trading</em>. CFTC. <a href="https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/FuturesMarketBasics/index.htm" rel="noopener noreferrer">https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/FuturesMarketBasics/index.htm</a> (accessed 2026-11-25)</li>
+<li>IFRS Foundation. <em>IAS 32 Financial Instruments: Presentation</em>. IFRS Foundation. <a href="https://www.ifrs.org/issued-standards/list-of-standards/ias-32-financial-instruments-presentation/" rel="noopener noreferrer">https://www.ifrs.org/issued-standards/list-of-standards/ias-32-financial-instruments-presentation/</a> (accessed 2026-11-25)</li>
+<li>U.S. Energy Information Administration. <em>EIA energy data</em>. EIA. <a href="https://www.eia.gov/" rel="noopener noreferrer">https://www.eia.gov/</a> (accessed 2026-11-25)</li>
+<li>U.S. Energy Information Administration. <em>Refining crude oil</em>. U.S. Energy Information Administration. <a href="https://www.eia.gov/energyexplained/oil-and-petroleum-products/refining-crude-oil.php" rel="noopener noreferrer">https://www.eia.gov/energyexplained/oil-and-petroleum-products/refining-crude-oil.php</a> (accessed: 2026-11-05)</li>
+<li>Intercontinental Exchange. <em>Brent Crude Futures</em>. Intercontinental Exchange. <a href="https://www.ice.com/products/219/Brent-Crude-Futures" rel="noopener noreferrer">https://www.ice.com/products/219/Brent-Crude-Futures</a> (accessed: 2026-11-05)</li>
+<li>World Bank. <em>Electric power consumption (kWh per capita) — World Development Indicators</em>. World Bank. <a href="https://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC" rel="noopener noreferrer">https://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC</a> (accessed 2026-12-19)</li>
+<li>World Bank. <em>Electricity production from oil sources (% of total) — World Bank Open Data indicator</em>. World Bank. <a href="https://data.worldbank.org/indicator/EG.ELC.PETR.ZS" rel="noopener noreferrer">https://data.worldbank.org/indicator/EG.ELC.PETR.ZS</a> (accessed 2026-12-19)</li>
+<li>World Bank. <em>Renewable electricity output (% of total electricity output) — World Bank Open Data indicator</em>. World Bank. <a href="https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS" rel="noopener noreferrer">https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS</a> (accessed 2026-12-19)</li>
+<li>World Bank. <em>Electricity production from renewable sources, excluding hydroelectric (kWh) — World Bank Open Data indicator</em>. World Bank. <a href="https://data.worldbank.org/indicator/EG.ELC.RNWX.KH" rel="noopener noreferrer">https://data.worldbank.org/indicator/EG.ELC.RNWX.KH</a> (accessed 2026-12-19)</li>
+<li>World Bank. <em>Electricity production from renewable sources, excluding hydroelectric (% of total) — World Bank Open Data indicator</em>. World Bank. <a href="https://data.worldbank.org/indicator/EG.ELC.RNWX.ZS" rel="noopener noreferrer">https://data.worldbank.org/indicator/EG.ELC.RNWX.ZS</a> (accessed 2026-12-19)</li>
+<li>World Bank. <em>World Bank Commodity Price Data (The Pink Sheet), monthly prices in nominal US dollars</em>. World Bank. <a href="https://www.worldbank.org/en/research/commodity-markets" rel="noopener noreferrer">https://www.worldbank.org/en/research/commodity-markets</a> (accessed 2026-12-21)</li>
+<li>World Bank. <em>World Bank Open Data indicator EG.ELC.COAL.ZS: Electricity production from coal sources (% of total)</em>. World Bank. <a href="https://data.worldbank.org/indicator/EG.ELC.COAL.ZS" rel="noopener noreferrer">https://data.worldbank.org/indicator/EG.ELC.COAL.ZS</a> (accessed 2026-12-21)</li>
+<li>World Bank. <em>World Bank Open Data indicator EG.ELC.NGAS.ZS: Electricity production from natural gas sources (% of total)</em>. World Bank. <a href="https://data.worldbank.org/indicator/EG.ELC.NGAS.ZS" rel="noopener noreferrer">https://data.worldbank.org/indicator/EG.ELC.NGAS.ZS</a> (accessed 2026-12-21)</li>
+<li>World Bank. <em>World Bank Open Data indicator EG.ELC.NUCL.ZS: Electricity production from nuclear sources (% of total)</em>. World Bank. <a href="https://data.worldbank.org/indicator/EG.ELC.NUCL.ZS" rel="noopener noreferrer">https://data.worldbank.org/indicator/EG.ELC.NUCL.ZS</a> (accessed 2026-12-21)</li>
+<li>World Bank. <em>World Bank Open Data indicator EG.ELC.HYRO.ZS: Electricity production from hydroelectric sources (% of total)</em>. World Bank. <a href="https://data.worldbank.org/indicator/EG.ELC.HYRO.ZS" rel="noopener noreferrer">https://data.worldbank.org/indicator/EG.ELC.HYRO.ZS</a> (accessed 2026-12-21)</li>
+</ol>
+  <section class="article-demo" id="demo-check" data-demo="check" data-lang="en" aria-labelledby="demo-check-title" data-check-done="All three are covered: the core of this article is in place." data-check-pending="One item is still open: go back to the matching section and retell it with a number or counterexample." data-check-count="Ticked"> <header class="demo-head"> <div class="demo-head-top"> <p class="demo-eyebrow">Worked demo</p> <button class="demo-reset" type="button" data-demo-reset>Reset</button> </div> <h2 id="demo-check-title">Read-through check: can you say three things?</h2> <p class="demo-intro">No recitation needed. Tick each sentence below and see whether you can explain the mechanism, one worked example and one boundary in your own words.</p> </header>          <div class="demo-check"> <ul class="demo-check-list"> <li> <label> <input type="checkbox" data-check-index="0"> <span>Explain the definition, unit and denominator of marginal pricing.</span> </label> </li><li> <label> <input type="checkbox" data-check-index="1"> <span>Place capacity market inside its institutional boundary.</span> </label> </li><li> <label> <input type="checkbox" data-check-index="2"> <span>Name one condition under which the article’s conclusion does not hold</span> </label> </li> </ul> <p class="demo-check-status" data-out="checkStatus" role="status"> Ticked 0 / 3
+</p> </div> <p class="demo-footnote">The numbers are teaching assumptions that show relationships, not forecasts or investment advice.</p> </section><script type="module" src="/_astro/ArticleDemo.astro_astro_type_script_index_0_lang.Bmsl2eJv.js"></script> <p class="notice"> This article has passed the current publication gate. Factual, calculation and translation revisions update both language versions together. </p> <section class="article-cite" aria-labelledby="cite-heading"> <h2 id="cite-heading">Cite this article</h2> <p>For non-commercial citation, credit the author, title, site and link. Third-party sources remain under their own licences.</p> <code data-cite-text>Marginal pricing of electricity: unit sequencing, capacity market and negative electricity prices. 51invest, 2026-11-25. https://finance.51invest.com/markets/en/learn/power-merit-order-capacity-negative-prices/</code> <div class="cite-actions"> <button type="button" data-copy-cite>Copy citation</button> <span data-cite-status role="status" aria-live="polite"></span> </div> </section> <nav class="article-pager" aria-label="Previous and next in this station"> <a href="/markets/en/learn/copper-inventories-and-curve/"> <small>Previous</small> <strong>Copper’s Inventories and Term Structure: Explicit, Implicit, and Squeezes</strong> </a> <a class="next" href="/markets/en/learn/plant-maintenance-safety-stock/"> <small>Next</small> <strong>Equipment maintenance and safety inventory: transmission of supply shocks</strong> </a> </nav> <p> <a class="button secondary" href="/markets/en/"> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class> <path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path>                </svg>Back to station </a> </p> </div> <aside class="article-aside" aria-label="Article information"> <section class="aside-card article-toc-aside"> <h2>Contents</h2> <ol> <li><a href="#section-1">Problem and conclusion</a></li><li><a href="#section-2">Definitions and boundaries</a></li><li><a href="#section-3">Mechanism chain</a></li><li><a href="#section-4">Data and conventions</a></li><li><a href="#section-5">Evidence grades</a></li><li><a href="#section-6">Timeline and institutional dates</a></li><li><a href="#section-7">Orders of magnitude and sensitivity</a></li><li><a href="#section-8">Counterfactual and boundaries</a></li><li><a href="#section-9">Three misreadings</a></li><li><a href="#section-10">Application checklist</a></li><li><a href="#section-11">Review and the next judgement</a></li><li><a href="#section-12">One-page worksheet</a></li><li><a href="#section-13">Interfaces with other articles</a></li><li><a href="#section-14">Related</a></li><li><a href="#section-15">Figures</a></li><li><a href="#section-16">Exercises</a></li><li><a href="#section-17">Archival and documentary photographs</a></li><li><a href="#section-18">Advanced review note</a></li><li><a href="#section-19">Extended check</a></li><li><a href="#section-20">Learning objectives and review path</a></li><li><a href="#section-21">Source-to-claim map</a></li><li><a href="#section-22">Sources</a></li> </ol> </section> <section class="aside-card"> <h2>Learning objectives</h2> <ul> <li>Explain the definition, unit and denominator of marginal pricing.</li><li>Place capacity market inside its institutional boundary.</li><li>Use Negative electricity price to decide when the conclusion fails.</li> </ul> </section> <section class="aside-card"> <h2>Required prerequisites</h2> <ul> <li> <a href="/markets/en/learn/crude-oil-and-refined-products/">MKT-013 · Crude Oil and Refined Products</a> </li> </ul> </section> <section class="aside-card"> <h2>Recommended reading</h2> <ul> <li> <a href="/markets/en/learn/crude-oil-and-refined-products/">MKT-013 · Crude Oil and Refined Products</a> </li><li> <a href="/markets/en/learn/natural-gas-and-electricity-markets/">MKT-014 · Natural Gas and Electricity Markets</a> </li> </ul> </section> <section class="aside-card"> <h2>AI review record</h2> <p class="muted"> There is no human sign-off; these states come from the AI-only editorial review. </p> <ul> <li> Facts and calculations : AI review passed </li><li> Subject : AI review passed </li><li> English : AI review passed </li><li> Page : AI review passed </li> </ul> <p class="muted"> Review date: 2026-11-26 </p> </section> <section class="aside-card"> <h2>Sources</h2> <div class="source"> <a href="https://www.finra.org/investors/investing/investing-basics/asset-allocation-diversification" rel="noopener noreferrer" target="_blank">Asset Allocation and Diversification</a> <p>FINRA · FINRA</p> <p>Accessed: 2026-11-25 · License: Copyrighted; reproduction prohibited, linking permitted (cite-only)</p> <p>Supports: Used to check the definition, institution or measurement convention behind &quot;marginal pricing&quot;; the article does not treat material absent from the source as fact.</p> </div><div class="source"> <a href="https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/FuturesMarketBasics/index.htm" rel="noopener noreferrer" target="_blank">Basics of Futures Trading</a> <p>U.S. Commodity Futures Trading Commission · CFTC</p> <p>Accessed: 2026-11-25 · License: U.S. Government work (public domain), 17 U.S.C. §105</p> <p>Supports: Used to check the definition, institution or measurement convention behind &quot;marginal pricing&quot;; the article does not treat material absent from the source as fact.</p> </div><div class="source"> <a href="https://www.ifrs.org/issued-standards/list-of-standards/ias-32-financial-instruments-presentation/" rel="noopener noreferrer" target="_blank">IAS 32 Financial Instruments: Presentation</a> <p>IFRS Foundation · IFRS Foundation</p> <p>Accessed: 2026-11-25 · License: IFRS 基金会标准摘要页（页面自述：“The IFRS Foundation is a not-for-profit, public interest organisation”）；本次抓取的页面去标签文本中未出现转载许可条款，页尾版权声明由脚本渲染、未在纯文本中取到，故按 cite-only 处理并留待条款页复核。</p> <p>Supports: Used to check the definition, institution or measurement convention behind &quot;marginal pricing&quot;; the article does not treat material absent from the source as fact.</p> </div><div class="source"> <a href="https://www.eia.gov/" rel="noopener noreferrer" target="_blank">EIA energy data</a> <p>U.S. Energy Information Administration · EIA</p> <p>Accessed: 2026-11-25 · License: U.S. government work</p> <p>Supports: Used to check the definition, institution or measurement convention behind &quot;marginal pricing&quot;; the article does not treat material absent from the source as fact.</p> </div><div class="source"> <a href="https://www.eia.gov/energyexplained/oil-and-petroleum-products/refining-crude-oil.php" rel="noopener noreferrer" target="_blank">Refining crude oil</a> <p>U.S. Energy Information Administration · U.S. Energy Information Administration</p> <p>Accessed: 2026-11-05 · License: Public domain (U.S. Government work)</p> <p>Supports: Background further-reading source from the same module (MKT-M08) for comparing institutions, measurement conventions or terminology; it is not used to support new figures or causal claims in this article.</p> </div><div class="source"> <a href="https://www.ice.com/products/219/Brent-Crude-Futures" rel="noopener noreferrer" target="_blank">Brent Crude Futures</a> <p>Intercontinental Exchange · Intercontinental Exchange</p> <p>Accessed: 2026-11-05 · License: Copyrighted; all rights reserved, no ownership granted to users (cite-only)</p> <p>Supports: Background further-reading source from the same module (MKT-M08) for comparing institutions, measurement conventions or terminology; it is not used to support new figures or causal claims in this article.</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC" rel="noopener noreferrer" target="_blank">Electric power consumption (kWh per capita) — World Development Indicators</a> <p>World Bank · World Bank</p> <p>Accessed: 2026-12-19 · License: CC BY 4.0 (World Bank Dataset Terms of Use; attribution required)</p> <p>Supports: The World Bank World Development Indicators series “Electric power consumption (kWh per capita)” provides a cross-country statistical definition for this topic as a background data entry point; dated figures and judgements in the article remain attributed to its existing sources.</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/EG.ELC.PETR.ZS" rel="noopener noreferrer" target="_blank">Electricity production from oil sources (% of total) — World Bank Open Data indicator</a> <p>World Bank · World Bank</p> <p>Accessed: 2026-12-19 · License: World Bank Open Data terms of use; cite-only</p> <p>Supports: The World Bank Open Data indicator “Electricity production from oil sources (% of total)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources.</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS" rel="noopener noreferrer" target="_blank">Renewable electricity output (% of total electricity output) — World Bank Open Data indicator</a> <p>World Bank · World Bank</p> <p>Accessed: 2026-12-19 · License: World Bank Open Data terms of use; cite-only</p> <p>Supports: The World Bank Open Data indicator “Renewable electricity output (% of total electricity output)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources.</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/EG.ELC.RNWX.KH" rel="noopener noreferrer" target="_blank">Electricity production from renewable sources, excluding hydroelectric (kWh) — World Bank Open Data indicator</a> <p>World Bank · World Bank</p> <p>Accessed: 2026-12-19 · License: World Bank Open Data terms of use; cite-only</p> <p>Supports: The World Bank Open Data indicator “Electricity production from renewable sources, excluding hydroelectric (kWh)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources.</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/EG.ELC.RNWX.ZS" rel="noopener noreferrer" target="_blank">Electricity production from renewable sources, excluding hydroelectric (% of total) — World Bank Open Data indicator</a> <p>World Bank · World Bank</p> <p>Accessed: 2026-12-19 · License: World Bank Open Data terms of use; cite-only</p> <p>Supports: The World Bank Open Data indicator “Electricity production from renewable sources, excluding hydroelectric (% of total)” provides a cross-country statistical definition and data entry point for background checking; dated figures and judgements in the article remain attributed to its existing sources.</p> </div><div class="source"> <a href="https://www.worldbank.org/en/research/commodity-markets" rel="noopener noreferrer" target="_blank">World Bank Commodity Price Data (The Pink Sheet), monthly prices in nominal US dollars</a> <p>World Bank · World Bank</p> <p>Accessed: 2026-12-21 · License: CC BY 4.0 (World Bank Open Data); cite-only</p> <p>Supports: Used to check monthly nominal USD prices for Australian and South African thermal coal; coal prices provide fuel-input context for marginal electricity costing, not electricity price estimates.</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/EG.ELC.COAL.ZS" rel="noopener noreferrer" target="_blank">World Bank Open Data indicator EG.ELC.COAL.ZS: Electricity production from coal sources (% of total)</a> <p>World Bank · World Bank</p> <p>Accessed: 2026-12-21 · License: CC BY 4.0 (World Bank Open Data)</p> <p>Supports: Used to show the long-run structure of coal-fired electricity generation in five countries as fuel-mix context for merit-order and marginal-cost discussion; generation mix is not a marginal-price estimate.</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/EG.ELC.NGAS.ZS" rel="noopener noreferrer" target="_blank">World Bank Open Data indicator EG.ELC.NGAS.ZS: Electricity production from natural gas sources (% of total)</a> <p>World Bank · World Bank</p> <p>Accessed: 2026-12-21 · License: CC BY 4.0 (World Bank Open Data)</p> <p>Supports: Used to show the natural-gas share of electricity generation and the role of gas in peaking and marginal pricing; contains no price or capacity-market clearing estimates.</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/EG.ELC.NUCL.ZS" rel="noopener noreferrer" target="_blank">World Bank Open Data indicator EG.ELC.NUCL.ZS: Electricity production from nuclear sources (% of total)</a> <p>World Bank · World Bank</p> <p>Accessed: 2026-12-21 · License: CC BY 4.0 (World Bank Open Data)</p> <p>Supports: Used to show the nuclear share of electricity generation; nuclear power typically runs as baseload and is not described as the marginal unit; the complete series ends in 2023.</p> </div><div class="source"> <a href="https://data.worldbank.org/indicator/EG.ELC.HYRO.ZS" rel="noopener noreferrer" target="_blank">World Bank Open Data indicator EG.ELC.HYRO.ZS: Electricity production from hydroelectric sources (% of total)</a> <p>World Bank · World Bank</p> <p>Accessed: 2026-12-21 · License: CC BY 4.0 (World Bank Open Data)</p> <p>Supports: Used to show the hydropower share of electricity generation; hydropower depends on water inflows and seasonality, so the caption presents annual generation structure without attributing yearly swings.</p> </div> </section>  </aside> </div> </article><script type="module">var e=document.querySelector(`[data-reading-progress] span`),t=document.querySelector(`article`);if(e&&t){let n=()=>{let n=t.offsetTop,r=t.offsetHeight-window.innerHeight,i=r>0?(window.scrollY-n)/r:0;e.style.width=`${Math.min(1,Math.max(0,i))*100}%`};window.addEventListener(`scroll`,n,{passive:!0}),window.addEventListener(`resize`,n),n()}var n=document.querySelector(`[data-copy-cite]`),r=document.querySelector(`[data-cite-text]`),i=document.querySelector(`[data-cite-status]`);n?.addEventListener(`click`,async()=>{if(!r)return;let e=r.textContent?.trim()??``;try{await navigator.clipboard.writeText(e),i&&(i.textContent=document.documentElement.lang===`en`?`Copied`:`已复制`)}catch{i&&(i.textContent=document.documentElement.lang===`en`?`Copy failed; select the text manually.`:`复制失败，请手动选择文字。`)}window.setTimeout(()=>{i&&(i.textContent=``)},2500)});</script>  </main> <footer class="site-footer"> <div class="container footer-inner"> <div class="footer-brand"> <span class="footer-mascot"><img src="/_astro/neutral-96.C_O3EMQo.webp" srcset="/_astro/neutral-96.C_O3EMQo.webp 96w, /_astro/neutral-192.DqZtmO9K.webp 192w" sizes="28px" width="28" height="28" alt class="mascot" loading="lazy" decoding="async"></span> <div> <strong>51Invest</strong> <p class="footer-note">A free, non-commercial knowledge site. Sources and definitions are stated; nothing here is investment advice. Review is AI-only and never presented as human sign-off or external peer review.</p> </div> </div> <nav class="footer-links" aria-label="Footer links"> <a href="https://51invest.com/en/">Home</a><a href="https://51invest.com/en/contents/">Content map</a><a href="https://51invest.com/en/topics/">Topics</a><a href="https://51invest.com/en/glossary/">Glossary</a><a href="https://51invest.com/en/search/">Search</a><a href="https://charts.51invest.com/en/">Charts</a><a href="https://curriculum.51invest.com/en/">Curriculum</a><a href="https://ai.51invest.com/en/">AI tools</a><a href="https://51invest.com/en/image-credits/">Image credits</a><a href="https://51invest.com/en/about/">About</a><a href="https://51invest.com/en/method/">Method</a><a href="https://51invest.com/en/corrections/">Corrections</a><a href="https://51invest.com/en/privacy/">Privacy</a><a href="https://nav.51invest.com/">Directory</a> </nav> </div> </footer> <nav class="core-mobile-nav" aria-label="Quick navigation"> <a class="core-mobile-link" href="https://51invest.com/en/" aria-label="Home" title="Home"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>    <path d="m3 10 9-7 9 7"></path><path d="M5 9v11h14V9"></path><path d="M9 20v-6h6v6"></path>             </svg> <span>Home</span> </a><a class="core-mobile-link" href="https://economics.51invest.com/en/" aria-label="Economics" title="Economics"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>           <path d="M4 19V5"></path><path d="M4 19h16"></path><path d="m7 15 3-4 3 2 4-6"></path>      </svg> <span>Economics</span> </a><a class="core-mobile-link" href="https://curriculum.51invest.com/en/" aria-label="Curriculum" title="Curriculum"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>  <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5z"></path><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"></path>               </svg> <span>Curriculum</span> </a><a class="core-mobile-link" href="https://charts.51invest.com/en/" aria-label="Charts" title="Charts"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>           <path d="M4 19V5"></path><path d="M4 19h16"></path><path d="m7 15 3-4 3 2 4-6"></path>      </svg> <span>Charts</span> </a><a class="core-mobile-link" href="https://ai.51invest.com/en/" aria-label="AI Tools" title="AI Tools"> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class>                <path d="M9 3h6"></path><path d="M10 3v5L5 17a3 3 0 0 0 2.6 4h8.8a3 3 0 0 0 2.6-4L14 8V3"></path><path d="M7 15h10"></path> </svg> <span>AI Tools</span> </a> </nav><script type="module">var e=document.documentElement,t=[`auto`,`light`,`dark`],n=matchMedia(`(prefers-color-scheme: dark)`),r=()=>{let t=e.dataset.themeMode;return t===`light`||t===`dark`?t:`auto`},i=()=>{let e=location.hostname.toLowerCase();return e===`51invest.com`||e.endsWith(`.51invest.com`)?`; Domain=.51invest.com`:``},a=e=>{try{localStorage.setItem(`51invest-theme`,e)}catch{}try{let t=location.protocol===`https:`?`; Secure`:``;document.cookie=`51invest-theme=${e}; Path=/; Max-Age=31536000; SameSite=Lax${i()}${t}`}catch{}},o=e=>{document.querySelectorAll(`[data-theme-toggle]`).forEach(t=>{let n=t.dataset[`label${e[0].toUpperCase()}${e.slice(1)}`];n&&(t.setAttribute(`aria-label`,n),t.setAttribute(`title`,n))})},s=t=>{e.dataset.themeMode=t,e.dataset.theme=t===`auto`?n.matches?`dark`:`light`:t,a(t),o(t)};o(r()),document.querySelectorAll(`[data-theme-toggle]`).forEach(e=>{e.addEventListener(`click`,()=>{s(t[(t.indexOf(r())+1)%t.length])})}),n.addEventListener(`change`,()=>{r()===`auto`&&(e.dataset.theme=n.matches?`dark`:`light`)}),document.querySelectorAll(`[data-language-link]`).forEach(e=>{e.addEventListener(`click`,()=>{let t=e.dataset.languageLink;if(t===`zh`||t===`en`){try{localStorage.setItem(`51invest-language`,JSON.stringify(t))}catch{}try{let e=location.protocol===`https:`?`; Secure`:``;document.cookie=`51invest-language=${t}; Path=/; Max-Age=31536000; SameSite=Lax${i()}${e}`}catch{}}})});</script> </body> </html>
